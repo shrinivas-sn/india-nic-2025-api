@@ -1,0 +1,3850 @@
+{
+  "meta": {
+    "dataset": "India NIC-2025 Industry Classification & NIC-2008 Concordance",
+    "standard_alignment": "UN ISIC Rev. 5",
+    "published_date": "2025-11-18",
+    "fetched_at": "2026-11-30T13:52:22.539Z",
+    "copyright_policy_url": "https://www.mospi.gov.in/CopyrightPolicy",
+    "attribution": "National Statistics Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI), Government of India (mospi.gov.in) — GSDD 2026 Category A",
+    "disclaimer": "Structured JSON index and bidirectional crosswalk adapted from official MoSPI NIC-2025 and NIC-2008 files under GSDD 2026 Category A; does not imply endorsement or association by MoSPI or the Government of India.",
+    "sources": {
+      "nic2025_xlsx": {
+        "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1763618655097_29a4a622-fa4c-47e9-abba-b549e27a1bbb_NIC_2025.xlsx",
+        "sha256": "ad3b8f24a40de5650c9fa8d06a36940c6e3c5d159d4f82d6c5cb3740d4e324c0",
+        "bytes": 213156,
+        "last_modified": "Thu, 20 Nov 2025 06:04:15 GMT"
+      },
+      "nic2008_xlsx": {
+        "url": "https://www.mospi.gov.in/uploads/documents/publicDocuments/1760616763355-NIC_2008.xlsx",
+        "sha256": "7dad3bc665da03df3da73e54b25eb0d08b58ea781204537afe9278a3407c9dba",
+        "bytes": 77938,
+        "last_modified": "Thu, 16 Oct 2025 12:12:43 GMT"
+      },
+      "nic2025_pdf": {
+        "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1763457214315_c3e5d4f3-8e25-4775-85e3-ad42d571652f_NIC_2025_Final.pdf",
+        "sha256": "66bc2babc1e915b670b21a66d556c2933b97f72d9590a50cc535c5e9239fe709",
+        "bytes": 5143225,
+        "last_modified": "Tue, 18 Nov 2025 09:13:34 GMT"
+      }
+    },
+    "counts": {
+      "nic2025": {
+        "sections": 22,
+        "divisions": 86,
+        "groups": 257,
+        "classes": 463,
+        "subclasses": 1887,
+        "total_codes": 2693,
+        "total_nodes_including_sections": 2715
+      },
+      "nic2008": {
+        "divisions": 88,
+        "groups": 238,
+        "classes": 419,
+        "subclasses": 1304,
+        "total_codes": 2049
+      },
+      "crosswalk": {
+        "nic2025_classes_mapped": 463,
+        "nic2008_classes_mapped": 419
+      }
+    }
+  },
+  "sections": [
+    {
+      "code": "A",
+      "description": "Agriculture, forestry and fishing",
+      "divisions": [
+        {
+          "code": "01",
+          "description": "Crop and animal production, hunting and related service activities"
+        },
+        {
+          "code": "02",
+          "description": "Forestry and logging"
+        },
+        {
+          "code": "03",
+          "description": "Fishing and aquaculture"
+        }
+      ],
+      "counts": {
+        "divisions": 3,
+        "groups": 14,
+        "classes": 39,
+        "subclasses": 115
+      }
+    },
+    {
+      "code": "B",
+      "description": "Mining and quarrying",
+      "divisions": [
+        {
+          "code": "05",
+          "description": "Mining of coal and lignite"
+        },
+        {
+          "code": "06",
+          "description": "Extraction of crude petroleum and natural gas"
+        },
+        {
+          "code": "07",
+          "description": "Mining of metal ores"
+        },
+        {
+          "code": "08",
+          "description": "Other mining and quarrying"
+        },
+        {
+          "code": "09",
+          "description": "Mining support service activities"
+        }
+      ],
+      "counts": {
+        "divisions": 5,
+        "groups": 10,
+        "classes": 14,
+        "subclasses": 56
+      }
+    },
+    {
+      "code": "C",
+      "description": "Manufacturing",
+      "divisions": [
+        {
+          "code": "10",
+          "description": "Manufacture of food products"
+        },
+        {
+          "code": "11",
+          "description": "Manufacture of beverages"
+        },
+        {
+          "code": "12",
+          "description": "Manufacture of tobacco products"
+        },
+        {
+          "code": "13",
+          "description": "Manufacture of textiles"
+        },
+        {
+          "code": "14",
+          "description": "Manufacture of wearing apparel"
+        },
+        {
+          "code": "15",
+          "description": "Manufacture of leather and related products"
+        },
+        {
+          "code": "16",
+          "description": "Manufacture of wood and products of wood and cork, except furniture; Manufacture of articles of straw and plaiting materials"
+        },
+        {
+          "code": "17",
+          "description": "Manufacture of paper and paper products"
+        },
+        {
+          "code": "18",
+          "description": "Printing and reproduction of recorded media"
+        },
+        {
+          "code": "19",
+          "description": "Manufacture of coke and refined petroleum products"
+        },
+        {
+          "code": "20",
+          "description": "Manufacture of Chemical and Chemical Products"
+        },
+        {
+          "code": "21",
+          "description": "Manufacture of basic pharmaceutical products and pharmaceutical preparations"
+        },
+        {
+          "code": "22",
+          "description": "Manufacture of rubber and plastic products"
+        },
+        {
+          "code": "23",
+          "description": "Manufacture of other non-metallic mineral products"
+        },
+        {
+          "code": "24",
+          "description": "Manufacture of basic metals"
+        },
+        {
+          "code": "25",
+          "description": "Manufacture of fabricated metal products, except machinery and equipment"
+        },
+        {
+          "code": "26",
+          "description": "Manufacture of computer, electronic and optical products"
+        },
+        {
+          "code": "27",
+          "description": "Manufacture of electrical equipment"
+        },
+        {
+          "code": "28",
+          "description": "Manufacture of machinery and equipment n.e.c."
+        },
+        {
+          "code": "29",
+          "description": "Manufacture of motor vehicles, trailers and semi-trailers"
+        },
+        {
+          "code": "30",
+          "description": "Manufacture of other transport equipment"
+        },
+        {
+          "code": "31",
+          "description": "Manufacture of furniture"
+        },
+        {
+          "code": "32",
+          "description": "Other manufacturing"
+        },
+        {
+          "code": "33",
+          "description": "Repair, maintenance and installation of machinery and equipment"
+        }
+      ],
+      "counts": {
+        "divisions": 24,
+        "groups": 70,
+        "classes": 141,
+        "subclasses": 745
+      }
+    },
+    {
+      "code": "D",
+      "description": "Electricity, gas, steam and air conditioning supply",
+      "divisions": [
+        {
+          "code": "35",
+          "description": "Electricity, gas, steam and air conditioning supply"
+        }
+      ],
+      "counts": {
+        "divisions": 1,
+        "groups": 4,
+        "classes": 6,
+        "subclasses": 24
+      }
+    },
+    {
+      "code": "E",
+      "description": "Water supply; sewerage, waste management and remediation activities",
+      "divisions": [
+        {
+          "code": "36",
+          "description": "Water collection, treatment and supply"
+        },
+        {
+          "code": "37",
+          "description": "Sewerage"
+        },
+        {
+          "code": "39",
+          "description": "Remediation and other waste management service activities"
+        }
+      ],
+      "counts": {
+        "divisions": 3,
+        "groups": 6,
+        "classes": 8,
+        "subclasses": 44
+      }
+    },
+    {
+      "code": "F",
+      "description": "Construction",
+      "divisions": [
+        {
+          "code": "41",
+          "description": "Construction of residential and non-residential buildings"
+        },
+        {
+          "code": "42",
+          "description": "Civil engineering"
+        },
+        {
+          "code": "43",
+          "description": "Specialized construction activities"
+        }
+      ],
+      "counts": {
+        "divisions": 3,
+        "groups": 9,
+        "classes": 12,
+        "subclasses": 56
+      }
+    },
+    {
+      "code": "G",
+      "description": "Wholesale and retail trade",
+      "divisions": [
+        {
+          "code": "46",
+          "description": "Wholesale trade"
+        },
+        {
+          "code": "47",
+          "description": "Retail trade"
+        }
+      ],
+      "counts": {
+        "divisions": 2,
+        "groups": 17,
+        "classes": 41,
+        "subclasses": 234
+      }
+    },
+    {
+      "code": "H",
+      "description": "Transportation and storage",
+      "divisions": [
+        {
+          "code": "49",
+          "description": "Land transport and transport via pipelines"
+        },
+        {
+          "code": "50",
+          "description": "Water transport"
+        },
+        {
+          "code": "51",
+          "description": "Air Transport"
+        },
+        {
+          "code": "52",
+          "description": "Warehousing and support activities for transportation"
+        },
+        {
+          "code": "53",
+          "description": "Postal and courier activities"
+        }
+      ],
+      "counts": {
+        "divisions": 5,
+        "groups": 13,
+        "classes": 23,
+        "subclasses": 73
+      }
+    },
+    {
+      "code": "I",
+      "description": "Accommodation and food service activities",
+      "divisions": [
+        {
+          "code": "55",
+          "description": "Accommodation"
+        },
+        {
+          "code": "56",
+          "description": "Food and beverage service activities"
+        }
+      ],
+      "counts": {
+        "divisions": 2,
+        "groups": 9,
+        "classes": 10,
+        "subclasses": 31
+      }
+    },
+    {
+      "code": "J",
+      "description": "Publishing of books, newspapers, periodicals and other publishing activities",
+      "divisions": [
+        {
+          "code": "58",
+          "description": "Publishing activities"
+        },
+        {
+          "code": "59",
+          "description": "Motion picture, video and television programme production, sound recording and music publishing activities"
+        },
+        {
+          "code": "60",
+          "description": "Programming, broadcasting, news agency and other content distribution activities"
+        }
+      ],
+      "counts": {
+        "divisions": 3,
+        "groups": 7,
+        "classes": 15,
+        "subclasses": 41
+      }
+    },
+    {
+      "code": "K",
+      "description": "Telecommunications, computer programming, consultancy, computing infrastructure, and other information service activities",
+      "divisions": [
+        {
+          "code": "61",
+          "description": "Telecommunications"
+        },
+        {
+          "code": "62",
+          "description": "Computer programming, consultancy and related activities"
+        },
+        {
+          "code": "63",
+          "description": "Computing infrastructure, data processing, hosting, and other information service activities"
+        }
+      ],
+      "counts": {
+        "divisions": 3,
+        "groups": 8,
+        "classes": 9,
+        "subclasses": 37
+      }
+    },
+    {
+      "code": "L",
+      "description": "Financial and insurance activities",
+      "divisions": [
+        {
+          "code": "64",
+          "description": "Financial service activities, except insurance and pension funding"
+        },
+        {
+          "code": "65",
+          "description": "Insurance, reinsurance and pension funding, except compulsory social security"
+        },
+        {
+          "code": "66",
+          "description": "Activities auxiliary to financial service and insurance activities"
+        }
+      ],
+      "counts": {
+        "divisions": 3,
+        "groups": 10,
+        "classes": 24,
+        "subclasses": 82
+      }
+    },
+    {
+      "code": "M",
+      "description": "Real estate activities",
+      "divisions": [
+        {
+          "code": "68",
+          "description": "Real estate activities"
+        }
+      ],
+      "counts": {
+        "divisions": 1,
+        "groups": 2,
+        "classes": 3,
+        "subclasses": 13
+      }
+    },
+    {
+      "code": "N",
+      "description": "Professional, scientific and technical activities",
+      "divisions": [
+        {
+          "code": "69",
+          "description": "Legal and accounting activities"
+        },
+        {
+          "code": "70",
+          "description": "Activities of head offices; management consultancy activities"
+        },
+        {
+          "code": "71",
+          "description": "Architectural and engineering activities; technical testing and analysis"
+        },
+        {
+          "code": "72",
+          "description": "Scientific research and development"
+        },
+        {
+          "code": "73",
+          "description": "Activities of advertising, market research and public relations"
+        },
+        {
+          "code": "74",
+          "description": "Other professional, scientific and technical activities"
+        },
+        {
+          "code": "75",
+          "description": "Veterinary activities"
+        }
+      ],
+      "counts": {
+        "divisions": 7,
+        "groups": 16,
+        "classes": 17,
+        "subclasses": 69
+      }
+    },
+    {
+      "code": "O",
+      "description": "Administrative and support service activities",
+      "divisions": [
+        {
+          "code": "77",
+          "description": "Rental and leasing activities"
+        },
+        {
+          "code": "78",
+          "description": "Employment activities"
+        },
+        {
+          "code": "79",
+          "description": "Travel agency, tour operator, and other travel related activities"
+        },
+        {
+          "code": "80",
+          "description": "Investigation and security activities"
+        },
+        {
+          "code": "81",
+          "description": "Services to buildings and landscape activities"
+        },
+        {
+          "code": "82",
+          "description": "Office administrative, office support and other business support activities"
+        }
+      ],
+      "counts": {
+        "divisions": 6,
+        "groups": 18,
+        "classes": 25,
+        "subclasses": 51
+      }
+    },
+    {
+      "code": "P",
+      "description": "Public administration and defence; compulsory social security",
+      "divisions": [
+        {
+          "code": "84",
+          "description": "Public administration and defence; compulsory social security"
+        }
+      ],
+      "counts": {
+        "divisions": 1,
+        "groups": 3,
+        "classes": 8,
+        "subclasses": 17
+      }
+    },
+    {
+      "code": "Q",
+      "description": "Education",
+      "divisions": [
+        {
+          "code": "85",
+          "description": "Education"
+        }
+      ],
+      "counts": {
+        "divisions": 1,
+        "groups": 6,
+        "classes": 12,
+        "subclasses": 40
+      }
+    },
+    {
+      "code": "R",
+      "description": "Human health and social work activities",
+      "divisions": [
+        {
+          "code": "86",
+          "description": "Human health activities"
+        },
+        {
+          "code": "87",
+          "description": "Residential care activities"
+        },
+        {
+          "code": "88",
+          "description": "Social work activities without accommodation"
+        }
+      ],
+      "counts": {
+        "divisions": 3,
+        "groups": 9,
+        "classes": 11,
+        "subclasses": 62
+      }
+    },
+    {
+      "code": "S",
+      "description": "Arts, sports and recreation",
+      "divisions": [
+        {
+          "code": "90",
+          "description": "Arts creation and performing arts activities"
+        },
+        {
+          "code": "91",
+          "description": "Library, archives, museum and other cultural activities"
+        },
+        {
+          "code": "92",
+          "description": "Gambling and betting activities"
+        },
+        {
+          "code": "93",
+          "description": "Sports activities and amusement and recreation activities"
+        }
+      ],
+      "counts": {
+        "divisions": 4,
+        "groups": 10,
+        "classes": 19,
+        "subclasses": 39
+      }
+    },
+    {
+      "code": "T",
+      "description": "Other Service Activities",
+      "divisions": [
+        {
+          "code": "94",
+          "description": "Activities of membership organisations"
+        },
+        {
+          "code": "95",
+          "description": "Repair and maintenance of computers, personal and household goods, and motor vehicles and motorcycles"
+        },
+        {
+          "code": "96",
+          "description": "Personal service activities"
+        }
+      ],
+      "counts": {
+        "divisions": 3,
+        "groups": 12,
+        "classes": 22,
+        "subclasses": 54
+      }
+    },
+    {
+      "code": "U",
+      "description": "Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use",
+      "divisions": [
+        {
+          "code": "97",
+          "description": "Activities of households as employers of domestic personnel"
+        },
+        {
+          "code": "98",
+          "description": "Undifferentiated goods- and services-producing activities of private households for own use"
+        }
+      ],
+      "counts": {
+        "divisions": 2,
+        "groups": 3,
+        "classes": 3,
+        "subclasses": 3
+      }
+    },
+    {
+      "code": "V",
+      "description": "Activities of extraterritorial organizations and bodies",
+      "divisions": [
+        {
+          "code": "99",
+          "description": "Activities of extraterritorial organizations and bodies"
+        }
+      ],
+      "counts": {
+        "divisions": 1,
+        "groups": 1,
+        "classes": 1,
+        "subclasses": 1
+      }
+    }
+  ],
+  "crosswalk_stats": {
+    "total_nic2025_classes": 463,
+    "exact_one_to_one": 275,
+    "split_or_aggregated": 188
+  },
+  "featured_records": [
+    {
+      "code": "011101",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Growing of wheat",
+      "section": "A",
+      "section_title": "Agriculture, forestry and fishing",
+      "division": "01",
+      "group": "011",
+      "class_code": "0111",
+      "parent_code": "0111",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes all forms of growing of cereals, leguminous crops and oil seeds in open fields, for obtaining crops or for seed production. The growing of these crops is often combined within agricultural units.\n\nThis class excludes:\n- growing of rice, see 0112\n- growing of sweet corn, see 0113\n- growing of maize, lupines, kale for fodder, see 0119\n- growing of oleaginous fruits, see 0126",
+      "hierarchy": {
+        "section": {
+          "code": "A",
+          "description": "Agriculture, forestry and fishing"
+        },
+        "division": {
+          "code": "01",
+          "description": "Crop and animal production, hunting and related service activities"
+        },
+        "group": {
+          "code": "011",
+          "description": "Growing of non-perennial crops"
+        },
+        "class": {
+          "code": "0111",
+          "description": "Growing of cereals (except rice), leguminous crops and oil seeds"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "0111",
+        "mappings": [
+          {
+            "nic2008_class": "0111",
+            "is_partial": false,
+            "description": "Growing of cereals (except rice), leguminous crops and oil seeds",
+            "subclasses": [
+              {
+                "code": "01111",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of wheat"
+              },
+              {
+                "code": "01112",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of jowar, bajra and millets"
+              },
+              {
+                "code": "01113",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other cereals"
+              },
+              {
+                "code": "01114",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of pulses (dal) and other leguminous crops such as peas and beans, not used as oilseeds"
+              },
+              {
+                "code": "01115",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of mustard oil seed"
+              },
+              {
+                "code": "01116",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of groundnut oil seed"
+              },
+              {
+                "code": "01117",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of sunflower oil seed"
+              },
+              {
+                "code": "01118",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of soya bean oil seed"
+              },
+              {
+                "code": "01119",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other oil seeds"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "011201",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Growing of basmati paddy",
+      "section": "A",
+      "section_title": "Agriculture, forestry and fishing",
+      "division": "01",
+      "group": "011",
+      "class_code": "0112",
+      "parent_code": "0112",
+      "explanatory_note": null,
+      "hierarchy": {
+        "section": {
+          "code": "A",
+          "description": "Agriculture, forestry and fishing"
+        },
+        "division": {
+          "code": "01",
+          "description": "Crop and animal production, hunting and related service activities"
+        },
+        "group": {
+          "code": "011",
+          "description": "Growing of non-perennial crops"
+        },
+        "class": {
+          "code": "0112",
+          "description": "Growing of rice"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "0112",
+        "mappings": [
+          {
+            "nic2008_class": "0112",
+            "is_partial": false,
+            "description": "Growing of rice",
+            "subclasses": [
+              {
+                "code": "01121",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Organic farming of basmati rice"
+              },
+              {
+                "code": "01122",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Organic farming of non-basmati rice"
+              },
+              {
+                "code": "01123",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Inorganic farming of basmati rice"
+              },
+              {
+                "code": "01124",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Inorganic farming of non-basmati rice"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "107601",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Processing and blending of tea including manufacture of instant tea and its substitutes",
+      "section": "C",
+      "section_title": "Manufacturing",
+      "division": "10",
+      "group": "107",
+      "class_code": "1076",
+      "parent_code": "1076",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes:\n- manufacture of tea and coffee filled in bags\n- manufacture of instant tea and coffee mixes",
+      "hierarchy": {
+        "section": {
+          "code": "C",
+          "description": "Manufacturing"
+        },
+        "division": {
+          "code": "10",
+          "description": "Manufacture of food products"
+        },
+        "group": {
+          "code": "107",
+          "description": "Manufacture of other food products"
+        },
+        "class": {
+          "code": "1076",
+          "description": "Processing of coffee and tea"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "1079(p)",
+        "mappings": [
+          {
+            "nic2008_class": "1079",
+            "is_partial": true,
+            "description": "Manufacture of other food products n.e.c.",
+            "subclasses": [
+              {
+                "code": "10791",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Processing and blending of tea including manufacture of instant tea"
+              },
+              {
+                "code": "10792",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Coffee curing, roasting, grinding blending etc. and manufacturing of coffee products"
+              },
+              {
+                "code": "10793",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Processing of edible nuts"
+              },
+              {
+                "code": "10794",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of malted foods including foods for infants and handicapped"
+              },
+              {
+                "code": "10795",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Grinding and processing of spices"
+              },
+              {
+                "code": "10796",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of papads, appalam and similar food products"
+              },
+              {
+                "code": "10797",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of vitaminised high protein flour, frying of dal and other cereals"
+              },
+              {
+                "code": "10798",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Processing of salt into food-grade salt, e.g. iodized salt"
+              },
+              {
+                "code": "10799",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Other semi-processed, processed or instant foods n.e.c. except farinaceous products and malted foods and manufacturing activities like manufacture of egg powder, sambar powder etc. (this excludes the"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "261101",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Manufacture of solar cells",
+      "section": "C",
+      "section_title": "Manufacturing",
+      "division": "26",
+      "group": "261",
+      "class_code": "2611",
+      "parent_code": "2611",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class excludes: \n- manufacture of solar lights, see 2740 \n- manufacture of solar heating systems, see 2815 \n- installation of solar heating systems, see 4321",
+      "hierarchy": {
+        "section": {
+          "code": "C",
+          "description": "Manufacturing"
+        },
+        "division": {
+          "code": "26",
+          "description": "Manufacture of computer, electronic and optical products"
+        },
+        "group": {
+          "code": "261",
+          "description": "Manufacture of electronic components and boards"
+        },
+        "class": {
+          "code": "2611",
+          "description": "Manufacture of solar cells, solar panels and photovoltaic inverters"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "2610(p)",
+        "mappings": [
+          {
+            "nic2008_class": "2610",
+            "is_partial": true,
+            "description": "Manufacture of electronic components and boards",
+            "subclasses": [
+              {
+                "code": "26101",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of electronic capacitors, resistors, chokes, coils, transformers (electronic) and similar components"
+              },
+              {
+                "code": "26102",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of electron tubes, diodes, transistors and related discrete devices"
+              },
+              {
+                "code": "26103",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of integrated circuits (analog, digital or hybrid)"
+              },
+              {
+                "code": "26104",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of bare printed circuit boards, loading of components onto printed circuit boards; manufacture of interface cards (e.g. sound, video, controllers, network, modems)"
+              },
+              {
+                "code": "26105",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of display components (plasma, polymer, LCD, LED)"
+              },
+              {
+                "code": "26106",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of printer cables, monitor cables, USB cables, connectors etc."
+              },
+              {
+                "code": "26107",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of microprocessors"
+              },
+              {
+                "code": "26109",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of other electronic components n.e.c"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "261901",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Manufacture of electronic capacitors, resistors, chokes, coils, transformers (electronic) and similar components",
+      "section": "C",
+      "section_title": "Manufacturing",
+      "division": "26",
+      "group": "261",
+      "class_code": "2619",
+      "parent_code": "2619",
+      "explanatory_note": null,
+      "hierarchy": {
+        "section": {
+          "code": "C",
+          "description": "Manufacturing"
+        },
+        "division": {
+          "code": "26",
+          "description": "Manufacture of computer, electronic and optical products"
+        },
+        "group": {
+          "code": "261",
+          "description": "Manufacture of electronic components and boards"
+        },
+        "class": {
+          "code": "2619",
+          "description": "Manufacture of other electronic components and boards"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "2610(p)",
+        "mappings": [
+          {
+            "nic2008_class": "2610",
+            "is_partial": true,
+            "description": "Manufacture of electronic components and boards",
+            "subclasses": [
+              {
+                "code": "26101",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of electronic capacitors, resistors, chokes, coils, transformers (electronic) and similar components"
+              },
+              {
+                "code": "26102",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of electron tubes, diodes, transistors and related discrete devices"
+              },
+              {
+                "code": "26103",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of integrated circuits (analog, digital or hybrid)"
+              },
+              {
+                "code": "26104",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of bare printed circuit boards, loading of components onto printed circuit boards; manufacture of interface cards (e.g. sound, video, controllers, network, modems)"
+              },
+              {
+                "code": "26105",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of display components (plasma, polymer, LCD, LED)"
+              },
+              {
+                "code": "26106",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of printer cables, monitor cables, USB cables, connectors etc."
+              },
+              {
+                "code": "26107",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of microprocessors"
+              },
+              {
+                "code": "26109",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of other electronic components n.e.c"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "291001",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Manufacture of passenger cars (four wheelers) including electric four wheelers",
+      "section": "C",
+      "section_title": "Manufacturing",
+      "division": "29",
+      "group": "291",
+      "class_code": "2910",
+      "parent_code": "2910",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes the manufacture of electric, combustion and hybrid engine vehicles and of autonomous vehicles.\n\nThis class excludes: \n- manufacture of lamps for motor vehicles, see 2740 \n- manufacture of pistons, piston rings and carburetors, see 2811 \n- manufacture of agricultural and forestry tractors, see 2821 \n- manufacture of track laying excavators, see 2824 \n- manufacture of off-road dumping trucks, see 2824 \n- manufacture of bodies for motor vehicles, e.g. fire engines, travelling libraries, concrete-mixer lorries etc., see 2920 \n- manufacture of armoured vehicles for transport of goods, see 2920 \n- manufacture of electrical parts for motor vehicles, see 2930 \n- manufacture of parts and accessories for motor vehicles, see 2930 \n- manufacture of tanks and other military fighting vehicles, see 3040 \n- repair and maintenance of motor vehicles, see 9531 \n- manufacture of works trucks fitted with a crane, see 2816",
+      "hierarchy": {
+        "section": {
+          "code": "C",
+          "description": "Manufacturing"
+        },
+        "division": {
+          "code": "29",
+          "description": "Manufacture of motor vehicles, trailers and semi-trailers"
+        },
+        "group": {
+          "code": "291",
+          "description": "Manufacture of motor vehicles"
+        },
+        "class": {
+          "code": "2910",
+          "description": "Manufacture of motor vehicles"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "2910",
+        "mappings": [
+          {
+            "nic2008_class": "2910",
+            "is_partial": false,
+            "description": "Manufacture of motor vehicles",
+            "subclasses": [
+              {
+                "code": "29101",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of passenger cars"
+              },
+              {
+                "code": "29102",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of commercial vehicles such as vans, lorries, over-the-road tractors for semi-trailers etc."
+              },
+              {
+                "code": "29103",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of chassis fitted with engines for the motor vehicles included in this class"
+              },
+              {
+                "code": "29104",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of motor vehicle engines"
+              },
+              {
+                "code": "29109",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Manufacture of motor vehicles n.e.c."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "351101",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Electric power generation using coal",
+      "section": "D",
+      "section_title": "Electricity, gas, steam and air conditioning supply",
+      "division": "35",
+      "group": "351",
+      "class_code": "3511",
+      "parent_code": "3511",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class excludes:\n- production of electricity from renewable sources, see 3512\n- production of electricity through incineration of waste, see 3821",
+      "hierarchy": {
+        "section": {
+          "code": "D",
+          "description": "Electricity, gas, steam and air conditioning supply"
+        },
+        "division": {
+          "code": "35",
+          "description": "Electricity, gas, steam and air conditioning supply"
+        },
+        "group": {
+          "code": "351",
+          "description": "Electric power generation, transmission and distribution activities"
+        },
+        "class": {
+          "code": "3511",
+          "description": "Electric power generation activities from non-renewable sources"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "3510(p)",
+        "mappings": [
+          {
+            "nic2008_class": "3510",
+            "is_partial": true,
+            "description": "Electric power generation, transmission and distribution",
+            "subclasses": [
+              {
+                "code": "35101",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Electric power generation by hydroelectric power plants"
+              },
+              {
+                "code": "35102",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Electric power generation by coal based thermal power plants"
+              },
+              {
+                "code": "35103",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Electric power generation by non-coal based thermal (e.g. diesel, gas )"
+              },
+              {
+                "code": "35104",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Electric power generation and transmission by nuclear power plants"
+              },
+              {
+                "code": "35105",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Electric power generation using solar energy"
+              },
+              {
+                "code": "35106",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Electric power generation using other non conventional sources"
+              },
+              {
+                "code": "35107",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Transmission of electric energy"
+              },
+              {
+                "code": "35109",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Collection and distribution of electric energy to households, industrial, commercial and other users n.e.c."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "351201",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Electric power generation using hydropower",
+      "section": "D",
+      "section_title": "Electricity, gas, steam and air conditioning supply",
+      "division": "35",
+      "group": "351",
+      "class_code": "3512",
+      "parent_code": "3512",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes:\n- operation of generation facilities that produce electricity from renewable sources, e.g. gaseous biofuels, hydropower, on-shore and off-shore wind, solar photovoltaic, and thermal, geothermal and tide, wave and ocean energy.\n\nThis class excludes:\n- production of electricity from non-renewable sources, see 3511\n- production of electricity through incineration of waste, see 3821",
+      "hierarchy": {
+        "section": {
+          "code": "D",
+          "description": "Electricity, gas, steam and air conditioning supply"
+        },
+        "division": {
+          "code": "35",
+          "description": "Electricity, gas, steam and air conditioning supply"
+        },
+        "group": {
+          "code": "351",
+          "description": "Electric power generation, transmission and distribution activities"
+        },
+        "class": {
+          "code": "3512",
+          "description": "Electric power generation activities from renewable sources"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "3510(p)",
+        "mappings": [
+          {
+            "nic2008_class": "3510",
+            "is_partial": true,
+            "description": "Electric power generation, transmission and distribution",
+            "subclasses": [
+              {
+                "code": "35101",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Electric power generation by hydroelectric power plants"
+              },
+              {
+                "code": "35102",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Electric power generation by coal based thermal power plants"
+              },
+              {
+                "code": "35103",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Electric power generation by non-coal based thermal (e.g. diesel, gas )"
+              },
+              {
+                "code": "35104",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Electric power generation and transmission by nuclear power plants"
+              },
+              {
+                "code": "35105",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Electric power generation using solar energy"
+              },
+              {
+                "code": "35106",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Electric power generation using other non conventional sources"
+              },
+              {
+                "code": "35107",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Transmission of electric energy"
+              },
+              {
+                "code": "35109",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Collection and distribution of electric energy to households, industrial, commercial and other users n.e.c."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "477201",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Retail sale of pharmaceuticals, medical and orthopedic goods",
+      "section": "G",
+      "section_title": "Wholesale and retail trade",
+      "division": "47",
+      "group": "477",
+      "class_code": "4772",
+      "parent_code": "4772",
+      "explanatory_note": null,
+      "hierarchy": {
+        "section": {
+          "code": "G",
+          "description": "Wholesale and retail trade"
+        },
+        "division": {
+          "code": "47",
+          "description": "Retail trade"
+        },
+        "group": {
+          "code": "477",
+          "description": "Retail sale of other goods, except motor vehicles and motorcycles"
+        },
+        "class": {
+          "code": "4772",
+          "description": "Retail sale of pharmaceutical and medical goods, cosmetic and toilet articles"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "4772(p)+4789(p)+4791(p)+4799(p)",
+        "mappings": [
+          {
+            "nic2008_class": "4772",
+            "is_partial": true,
+            "description": "Retail sale of pharmaceutical and medical goods, cosmetic and toilet articles in specialized stores",
+            "subclasses": [
+              {
+                "code": "47721",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of pharmaceuticals, medical and orthopedic goods and toilet articles"
+              },
+              {
+                "code": "47722",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of perfumery and cosmetic articles"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4789",
+            "is_partial": true,
+            "description": "Retail sale via stalls and markets of other goods",
+            "subclasses": [
+              {
+                "code": "47890",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale via stalls and markets of other goods"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4791",
+            "is_partial": true,
+            "description": "Retail sale via mail order houses or via Internet",
+            "subclasses": [
+              {
+                "code": "47911",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale via mail order houses"
+              },
+              {
+                "code": "47912",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale via e-commerce"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4799",
+            "is_partial": true,
+            "description": "Other retail sale not in stores, stalls or markets",
+            "subclasses": [
+              {
+                "code": "47990",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Other retail sale not in stores, stalls or markets"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "479001",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Intermediation service activities for retail trade including through online platform",
+      "section": "G",
+      "section_title": "Wholesale and retail trade",
+      "division": "47",
+      "group": "479",
+      "class_code": "4790",
+      "parent_code": "4790",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes intermediation service activities for specialized and non-specialized retail trade that facilitate transactions between buyers and sellers for the ordering and/or delivering of physical goods for a fee or commission, without supplying and taking ownership of the goods that are intermediated. These activities can be carried out on digital platforms or through non-digital channels (face-to-face including door-to-door, phone, mail, etc.). The fee or commission can be received from either the buyers or sellers. Revenue for intermediation service activities for non-specialized retail trade can include other sources of income, such as revenues from advertising.\n\nThis class excludes:\n- operation of petrol stations, including commission sale of fuels, see 4730\n- activities of intermediaries in the retail sale of second hand goods, see 4774",
+      "hierarchy": {
+        "section": {
+          "code": "G",
+          "description": "Wholesale and retail trade"
+        },
+        "division": {
+          "code": "47",
+          "description": "Retail trade"
+        },
+        "group": {
+          "code": "479",
+          "description": "Intermediation service activities for retail sale"
+        },
+        "class": {
+          "code": "4790",
+          "description": "Intermediation service activities for retail sale"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "4510(p)+4711(p)+4719(p)+4721(p)+4722(p)+4723(p)+4730(p)+4741(p)+4742(p)+4751(p)+4752(p)+4753(p)+4759(p)+4761(p)+4762(p)+4763(p)+4764(p)+4771(p)+4772(p)+4773(p)+4774(p)+4791(p)+4799(p)",
+        "mappings": [
+          {
+            "nic2008_class": "4510",
+            "is_partial": true,
+            "description": "Sale of motor vehicles",
+            "subclasses": [
+              {
+                "code": "45101",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Wholesale and retail sale of new vehicles (passenger motor vehicles, ambulances, minibuses, jeeps, trucks, trailers and semi-trailers)"
+              },
+              {
+                "code": "45102",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Wholesale and retail sale of used motor vehicles"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4711",
+            "is_partial": true,
+            "description": "Retail sale in non-specialized stores with food, beverages or tobacco predominating",
+            "subclasses": [
+              {
+                "code": "47110",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale in non-specialized stores with food, beverages or tobacco predominating"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4719",
+            "is_partial": true,
+            "description": "Other retail sale in non-specialized stores",
+            "subclasses": [
+              {
+                "code": "47190",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Other retail sale in non-specialized stores"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4721",
+            "is_partial": true,
+            "description": "Retail sale of food in specialized stores",
+            "subclasses": [
+              {
+                "code": "47211",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of cereals and pulses, tea, coffee, spices and flour"
+              },
+              {
+                "code": "47212",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of fresh or preserved fruit and vegetables"
+              },
+              {
+                "code": "47213",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of meat, meat products, poultry products, fish, other seafood and products thereof"
+              },
+              {
+                "code": "47214",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of bakery products, dairy products and eggs"
+              },
+              {
+                "code": "47215",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of sugar confectionery and sweetmeat"
+              },
+              {
+                "code": "47219",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of other food products n.e.c."
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4722",
+            "is_partial": true,
+            "description": "Retail sale of beverages in specialized stores",
+            "subclasses": [
+              {
+                "code": "47221",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of alcoholic beverages not consumed on the spot"
+              },
+              {
+                "code": "47222",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of non-alcoholic beverages including icecream not for consumption on the premises"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4723",
+            "is_partial": true,
+            "description": "Retail sale of tobacco products in specialized stores",
+            "subclasses": [
+              {
+                "code": "47230",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of tobacco products in specialized stores"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4730",
+            "is_partial": true,
+            "description": "Retail sale of automotive fuel in specialized stores",
+            "subclasses": [
+              {
+                "code": "47300",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of automotive fuel in specialized stores [includes the activity of petrol filling stations."
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4741",
+            "is_partial": true,
+            "description": "Retail sale of computers, peripheral units, software and telecommunications equipment in specialized stores",
+            "subclasses": [
+              {
+                "code": "47411",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of computers and computer peripherals"
+              },
+              {
+                "code": "47412",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of video games"
+              },
+              {
+                "code": "47413",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of non-customized software"
+              },
+              {
+                "code": "47414",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of telecommunication equipment"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4742",
+            "is_partial": true,
+            "description": "Retail sale of audio and video equipment in specialized stores",
+            "subclasses": [
+              {
+                "code": "47420",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of audio and video equipment in specialized stores"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4751",
+            "is_partial": true,
+            "description": "Retail sale of textiles in specialized stores",
+            "subclasses": [
+              {
+                "code": "47510",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of textiles in specialized stores"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4752",
+            "is_partial": true,
+            "description": "Retail sale of hardware, paints and glass in specialized stores",
+            "subclasses": [
+              {
+                "code": "47521",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of building material such as bricks, wood, sanitary equipment"
+              },
+              {
+                "code": "47522",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of hardware including paints, varnishes and lacquers and do-it-yourself materials and equipments"
+              },
+              {
+                "code": "47523",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of glass"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4753",
+            "is_partial": true,
+            "description": "Retail sale of carpets, rugs, wall and floor coverings in specialized stores",
+            "subclasses": [
+              {
+                "code": "47531",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of carpets, rugs, curtains and net curtains"
+              },
+              {
+                "code": "47532",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of wallpaper and floor coverings"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4759",
+            "is_partial": true,
+            "description": "Retail sale of electrical household appliances, furniture, lighting equipment and other household articles in specialized stores",
+            "subclasses": [
+              {
+                "code": "47591",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of household furniture"
+              },
+              {
+                "code": "47592",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of household utensils and cutlery, crockery, glassware, china and pottery"
+              },
+              {
+                "code": "47593",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of gas stoves, cooking/kitchen appliances"
+              },
+              {
+                "code": "47594",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of refrigerators, washing machines and other electrical/electronic household goods"
+              },
+              {
+                "code": "47595",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of musical instruments"
+              },
+              {
+                "code": "47599",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of other household appliances n.e.c. ( security systems, such as locking devices, safes, and vaults, without installation or maintenance services etc. , wooden, cork and wickerwork goods,"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4761",
+            "is_partial": true,
+            "description": "Retail sale of books, newspapers and stationary in specialized stores",
+            "subclasses": [
+              {
+                "code": "47611",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of books of all kinds"
+              },
+              {
+                "code": "47612",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of newspapers and magazines"
+              },
+              {
+                "code": "47613",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of stationery office supplies such as pens, pencils, paper etc."
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4762",
+            "is_partial": true,
+            "description": "Retail sale of music and video recordings in specialized stores",
+            "subclasses": [
+              {
+                "code": "47620",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of music and video recordings in specialized stores"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4763",
+            "is_partial": true,
+            "description": "Retail sale of sporting equipment in specialized stores",
+            "subclasses": [
+              {
+                "code": "47630",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of sporting equipment in specialized stores"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4764",
+            "is_partial": true,
+            "description": "Retail sale of games and toys in specialized stores",
+            "subclasses": [
+              {
+                "code": "47640",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of games and toys in specialized stores"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4771",
+            "is_partial": true,
+            "description": "Retail sale of clothing, footwear and leather articles in specialized stores",
+            "subclasses": [
+              {
+                "code": "47711",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of readymade garments, hosiery goods, other articles of clothing and clothing accessories such as gloves, ties, braces etc."
+              },
+              {
+                "code": "47712",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of articles of fur and artificial fur"
+              },
+              {
+                "code": "47713",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of footwear"
+              },
+              {
+                "code": "47714",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of leather goods and travel accessories of leather and leather substitutes"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4772",
+            "is_partial": true,
+            "description": "Retail sale of pharmaceutical and medical goods, cosmetic and toilet articles in specialized stores",
+            "subclasses": [
+              {
+                "code": "47721",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of pharmaceuticals, medical and orthopedic goods and toilet articles"
+              },
+              {
+                "code": "47722",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of perfumery and cosmetic articles"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4773",
+            "is_partial": true,
+            "description": "Other retail sale of new goods in specialized stores",
+            "subclasses": [
+              {
+                "code": "47731",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of photographic, optical and precision equipment"
+              },
+              {
+                "code": "47732",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of watches and clocks"
+              },
+              {
+                "code": "47733",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of jewellery and imitation jewellery"
+              },
+              {
+                "code": "47734",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of flowers, plants, pet animals and pet food"
+              },
+              {
+                "code": "47735",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of souvenirs, craftwork and religious articles, stamps and coins"
+              },
+              {
+                "code": "47736",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of household fuel oil, bottled gas, coal and fuel wood"
+              },
+              {
+                "code": "47737",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of seeds, fertilizers, pesticides, machinery equipments and hand tools"
+              },
+              {
+                "code": "47738",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Activities of commercial art galleries"
+              },
+              {
+                "code": "47739",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Other retail sale of new goods in specialized stores n.e.c (weapons and ammunition, non food products)"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4774",
+            "is_partial": true,
+            "description": "Retail sale of second-hand goods",
+            "subclasses": [
+              {
+                "code": "47740",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale of second-hand goods"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4791",
+            "is_partial": true,
+            "description": "Retail sale via mail order houses or via Internet",
+            "subclasses": [
+              {
+                "code": "47911",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale via mail order houses"
+              },
+              {
+                "code": "47912",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Retail sale via e-commerce"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "4799",
+            "is_partial": true,
+            "description": "Other retail sale not in stores, stalls or markets",
+            "subclasses": [
+              {
+                "code": "47990",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Other retail sale not in stores, stalls or markets"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "621901",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Computer programming for third parties (clients) not including AI/ ML and cybersecurity applications",
+      "section": "K",
+      "section_title": "Telecommunications, computer programming, consultancy, computing infrastructure, and other information service activities",
+      "division": "62",
+      "group": "621",
+      "class_code": "6219",
+      "parent_code": "6219",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class excludes:\n- development of video game applications, see 6211\n- software publishing, see 582\n- planning and designing computer systems that integrate computer hardware, software and communication technologies, even though providing software might be an integral part, see 6220\n- blockchain/distributed ledger technology (DLT) data processing activities, see 6310",
+      "hierarchy": {
+        "section": {
+          "code": "K",
+          "description": "Telecommunications, computer programming, consultancy, computing infrastructure, and other information service activities"
+        },
+        "division": {
+          "code": "62",
+          "description": "Computer programming, consultancy and related activities"
+        },
+        "group": {
+          "code": "621",
+          "description": "Computer programming activities"
+        },
+        "class": {
+          "code": "6219",
+          "description": "Other computer programming activities"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "6201(p)",
+        "mappings": [
+          {
+            "nic2008_class": "6201",
+            "is_partial": true,
+            "description": "Computer programming activities",
+            "subclasses": [
+              {
+                "code": "62011",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Writing, modifying, testing of computer program to meet the needs of a particular client excluding web-page designing"
+              },
+              {
+                "code": "62012",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Web-page designing"
+              },
+              {
+                "code": "62013",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Providing software support and maintenance to the clients"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "631001",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Provision of computing infrastructure including cloud infrastructure and platform provision (IaaS, PaaS) including cloud computing (except software publishing and computer systems design)",
+      "section": "K",
+      "section_title": "Telecommunications, computer programming, consultancy, computing infrastructure, and other information service activities",
+      "division": "63",
+      "group": "631",
+      "class_code": "6310",
+      "parent_code": "6310",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class excludes:\n- software publishing, see 582\n- postproduction services to convert video content into streaming formats, see 5912\n- postproduction services to convert audio content into streaming formats, see 5920\n- third party on-demand audio streaming distribution services, see 6010\n- third party on-demand video streaming distribution services, see 6020\n- computer systems design, see 6220\n- issuing of digital currency, see 6411\n- issuing of crypto assets with a corresponding liability (not by a monetary authority), see 6499\n- repair and maintenance of computers and communications equipment, see 9510\n- electronic storage of archival material for access by the general public, see 9112",
+      "hierarchy": {
+        "section": {
+          "code": "K",
+          "description": "Telecommunications, computer programming, consultancy, computing infrastructure, and other information service activities"
+        },
+        "division": {
+          "code": "63",
+          "description": "Computing infrastructure, data processing, hosting, and other information service activities"
+        },
+        "group": {
+          "code": "631",
+          "description": "Computing infrastructure, data processing, hosting and related activities"
+        },
+        "class": {
+          "code": "6310",
+          "description": "Computing infrastructure, data processing, hosting and related activities"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "6311(p)",
+        "mappings": [
+          {
+            "nic2008_class": "6311",
+            "is_partial": true,
+            "description": "Data processing, hosting and related activities",
+            "subclasses": [
+              {
+                "code": "63111",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Data processing activities including report writing"
+              },
+              {
+                "code": "63112",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Web hosting activities"
+              },
+              {
+                "code": "63113",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Providing general time-share mainframe facilities to clients"
+              },
+              {
+                "code": "63114",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Providing data entry services"
+              },
+              {
+                "code": "63119",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Other data processing, hosting and related activities n.e.c."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "641901",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Activities of commercial banks, Regional Rural Banks, Local Area Banks",
+      "section": "L",
+      "section_title": "Financial and insurance activities",
+      "division": "64",
+      "group": "641",
+      "class_code": "6419",
+      "parent_code": "6419",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes the receiving of deposits and/or close substitutes for deposits and extending of credit or other forms of lending funds. The granting of credit can take a variety of forms, such as loans mortgages, consumer credit cards etc. These activities are generally carried out by monetary institutions other than central banks\n\nThis class excludes:\n- credit granting by specialised non-depository institutions, e.g. for house purchases, see 6492\n- credit card transaction processing and settlement activities, see 6619",
+      "hierarchy": {
+        "section": {
+          "code": "L",
+          "description": "Financial and insurance activities"
+        },
+        "division": {
+          "code": "64",
+          "description": "Financial service activities, except insurance and pension funding"
+        },
+        "group": {
+          "code": "641",
+          "description": "Monetary intermediation"
+        },
+        "class": {
+          "code": "6419",
+          "description": "Other monetary intermediation"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "6419",
+        "mappings": [
+          {
+            "nic2008_class": "6419",
+            "is_partial": false,
+            "description": "Other monetary intermediation",
+            "subclasses": [
+              {
+                "code": "64191",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Monetary intermediation of commercial banks, saving banks. postal savings bank and discount houses"
+              },
+              {
+                "code": "64192",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Activities of specialized institutions granting credit for house purchases that also take deposits"
+              },
+              {
+                "code": "64199",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Other monetary intermediation services n.e.c."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "649901",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Activities of investment and trading activities on Own-account, e.g., venture capital companies or investment clubs",
+      "section": "L",
+      "section_title": "Financial and insurance activities",
+      "division": "64",
+      "group": "649",
+      "class_code": "6499",
+      "parent_code": "6499",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class excludes:\n- issuing of crypto assets without a corresponding liability (not by a monetary authority), see 6310\n- financial leasing, see 6491\n- securitisation, see 6494\n- security and commodity contracts dealing on behalf of others (brokerage), see 6612\n- activities of currency exchanges, see 6612\n- brokerage of crypto assets, see 6612\n- mortgage brokerage, see 6619\n- investment funds management, see 6630\n- trade, leasing and rental of real estate property, see division 68\n- bill collection without debt buying up, see 8291\n- trade and brokerage of crypto assets without a corresponding liability (not by a monetary authority), see 8299\n- grant giving activities by membership organisations, see 9499",
+      "hierarchy": {
+        "section": {
+          "code": "L",
+          "description": "Financial and insurance activities"
+        },
+        "division": {
+          "code": "64",
+          "description": "Financial service activities, except insurance and pension funding"
+        },
+        "group": {
+          "code": "649",
+          "description": "Other financial service activities, except insurance and pension\nfunding activities"
+        },
+        "class": {
+          "code": "6499",
+          "description": "Other financial service activities n.e.c., except insurance and pension funding activities"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "6499(p)",
+        "mappings": [
+          {
+            "nic2008_class": "6499",
+            "is_partial": true,
+            "description": "Other financial service activities, except insurance and pension funding activities, n.e.c.",
+            "subclasses": [
+              {
+                "code": "64990",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Other financial service activities, except insurance and pension funding activities, n.e.c."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "721001",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Research and development on natural sciences",
+      "section": "N",
+      "section_title": "Professional, scientific and technical activities",
+      "division": "72",
+      "group": "721",
+      "class_code": "7210",
+      "parent_code": "7210",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class excludes:\n- DNA sequencing for ruling out or curing a specific disease, see 86",
+      "hierarchy": {
+        "section": {
+          "code": "N",
+          "description": "Professional, scientific and technical activities"
+        },
+        "division": {
+          "code": "72",
+          "description": "Scientific research and development"
+        },
+        "group": {
+          "code": "721",
+          "description": "Research and experimental development on natural sciences and engineering"
+        },
+        "class": {
+          "code": "7210",
+          "description": "Research and experimental development on natural sciences and engineering"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "7210",
+        "mappings": [
+          {
+            "nic2008_class": "7210",
+            "is_partial": false,
+            "description": "Research and experimental development on natural sciences and engineering",
+            "subclasses": [
+              {
+                "code": "72100",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Research and experimental development on natural sciences and engineering"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "851001",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Education in Play School (including in standalone schools)",
+      "section": "Q",
+      "section_title": "Education",
+      "division": "85",
+      "group": "851",
+      "class_code": "8510",
+      "parent_code": "8510",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class excludes:\n- child day-care activities, see 8890",
+      "hierarchy": {
+        "section": {
+          "code": "Q",
+          "description": "Education"
+        },
+        "division": {
+          "code": "85",
+          "description": "Education"
+        },
+        "group": {
+          "code": "851",
+          "description": "Pre-primary education"
+        },
+        "class": {
+          "code": "8510",
+          "description": "Pre-primary education"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "8510(p)",
+        "mappings": [
+          {
+            "nic2008_class": "8510",
+            "is_partial": true,
+            "description": "Pre-primary and primary education",
+            "subclasses": [
+              {
+                "code": "85101",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Pre-primary education (education preceding the first level)"
+              },
+              {
+                "code": "85102",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Primary education (education at the first level)"
+              },
+              {
+                "code": "85103",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Provision of literacy programmes for adults at primary level"
+              },
+              {
+                "code": "85104",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Special education for handicapped students at primary level"
+              },
+              {
+                "code": "85109",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Other primary education activities n.e.c."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "861001",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Activities of Multi-Specialty Hospitals, Super-Speciality Hospitals and General Medical Hospitals with inpatient services",
+      "section": "R",
+      "section_title": "Human health and social work activities",
+      "division": "86",
+      "group": "861",
+      "class_code": "8610",
+      "parent_code": "8610",
+      "explanatory_note": null,
+      "hierarchy": {
+        "section": {
+          "code": "R",
+          "description": "Human health and social work activities"
+        },
+        "division": {
+          "code": "86",
+          "description": "Human health activities"
+        },
+        "group": {
+          "code": "861",
+          "description": "Hospital activities"
+        },
+        "class": {
+          "code": "8610",
+          "description": "Hospital activities"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "8610(p)+8690(p)",
+        "mappings": [
+          {
+            "nic2008_class": "8610",
+            "is_partial": true,
+            "description": "Hospital activities",
+            "subclasses": [
+              {
+                "code": "86100",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Hospital activities"
+              }
+            ]
+          },
+          {
+            "nic2008_class": "8690",
+            "is_partial": true,
+            "description": "Other human health activities",
+            "subclasses": [
+              {
+                "code": "86901",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Activities of Ayurveda practitioners"
+              },
+              {
+                "code": "86902",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Activities of Unani practitioners"
+              },
+              {
+                "code": "86903",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Activities of homeopaths"
+              },
+              {
+                "code": "86904",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Activities of nurses, masseures, physiotherapists or other para-medical practitioners"
+              },
+              {
+                "code": "86905",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Activities of independent diagnostic/pathological laboratories"
+              },
+              {
+                "code": "86906",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Activities of independent blood banks"
+              },
+              {
+                "code": "86909",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Other human health activities n.e.c. (including independent ambulance activities)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "961001",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Laundry and dry cleaning, pressing, ironing and similar services, of all kinds of clothing (including fur) and textiles",
+      "section": "T",
+      "section_title": "Other Service Activities",
+      "division": "96",
+      "group": "961",
+      "class_code": "9610",
+      "parent_code": "9610",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class excludes: \n- repair and alteration of clothing, see 9529",
+      "hierarchy": {
+        "section": {
+          "code": "T",
+          "description": "Other Service Activities"
+        },
+        "division": {
+          "code": "96",
+          "description": "Personal service activities"
+        },
+        "group": {
+          "code": "961",
+          "description": "Washing and cleaning of textile and fur products"
+        },
+        "class": {
+          "code": "9610",
+          "description": "Washing and cleaning of textile and fur products"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "9601(p)",
+        "mappings": [
+          {
+            "nic2008_class": "9601",
+            "is_partial": true,
+            "description": "Washing and (dry-) cleaning of textile and fur products",
+            "subclasses": [
+              {
+                "code": "96010",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Washing and (dry-) cleaning of textile and fur products"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "011102",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Growing of Bajra and Jowar and other millets",
+      "section": "A",
+      "section_title": "Agriculture, forestry and fishing",
+      "division": "01",
+      "group": "011",
+      "class_code": "0111",
+      "parent_code": "0111",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes all forms of growing of cereals, leguminous crops and oil seeds in open fields, for obtaining crops or for seed production. The growing of these crops is often combined within agricultural units.\n\nThis class excludes:\n- growing of rice, see 0112\n- growing of sweet corn, see 0113\n- growing of maize, lupines, kale for fodder, see 0119\n- growing of oleaginous fruits, see 0126",
+      "hierarchy": {
+        "section": {
+          "code": "A",
+          "description": "Agriculture, forestry and fishing"
+        },
+        "division": {
+          "code": "01",
+          "description": "Crop and animal production, hunting and related service activities"
+        },
+        "group": {
+          "code": "011",
+          "description": "Growing of non-perennial crops"
+        },
+        "class": {
+          "code": "0111",
+          "description": "Growing of cereals (except rice), leguminous crops and oil seeds"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "0111",
+        "mappings": [
+          {
+            "nic2008_class": "0111",
+            "is_partial": false,
+            "description": "Growing of cereals (except rice), leguminous crops and oil seeds",
+            "subclasses": [
+              {
+                "code": "01111",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of wheat"
+              },
+              {
+                "code": "01112",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of jowar, bajra and millets"
+              },
+              {
+                "code": "01113",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other cereals"
+              },
+              {
+                "code": "01114",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of pulses (dal) and other leguminous crops such as peas and beans, not used as oilseeds"
+              },
+              {
+                "code": "01115",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of mustard oil seed"
+              },
+              {
+                "code": "01116",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of groundnut oil seed"
+              },
+              {
+                "code": "01117",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of sunflower oil seed"
+              },
+              {
+                "code": "01118",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of soya bean oil seed"
+              },
+              {
+                "code": "01119",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other oil seeds"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "011103",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Growing of other cereals (except rice) including pseudo-cereals",
+      "section": "A",
+      "section_title": "Agriculture, forestry and fishing",
+      "division": "01",
+      "group": "011",
+      "class_code": "0111",
+      "parent_code": "0111",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes all forms of growing of cereals, leguminous crops and oil seeds in open fields, for obtaining crops or for seed production. The growing of these crops is often combined within agricultural units.\n\nThis class excludes:\n- growing of rice, see 0112\n- growing of sweet corn, see 0113\n- growing of maize, lupines, kale for fodder, see 0119\n- growing of oleaginous fruits, see 0126",
+      "hierarchy": {
+        "section": {
+          "code": "A",
+          "description": "Agriculture, forestry and fishing"
+        },
+        "division": {
+          "code": "01",
+          "description": "Crop and animal production, hunting and related service activities"
+        },
+        "group": {
+          "code": "011",
+          "description": "Growing of non-perennial crops"
+        },
+        "class": {
+          "code": "0111",
+          "description": "Growing of cereals (except rice), leguminous crops and oil seeds"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "0111",
+        "mappings": [
+          {
+            "nic2008_class": "0111",
+            "is_partial": false,
+            "description": "Growing of cereals (except rice), leguminous crops and oil seeds",
+            "subclasses": [
+              {
+                "code": "01111",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of wheat"
+              },
+              {
+                "code": "01112",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of jowar, bajra and millets"
+              },
+              {
+                "code": "01113",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other cereals"
+              },
+              {
+                "code": "01114",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of pulses (dal) and other leguminous crops such as peas and beans, not used as oilseeds"
+              },
+              {
+                "code": "01115",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of mustard oil seed"
+              },
+              {
+                "code": "01116",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of groundnut oil seed"
+              },
+              {
+                "code": "01117",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of sunflower oil seed"
+              },
+              {
+                "code": "01118",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of soya bean oil seed"
+              },
+              {
+                "code": "01119",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other oil seeds"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "011104",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Growing of gram",
+      "section": "A",
+      "section_title": "Agriculture, forestry and fishing",
+      "division": "01",
+      "group": "011",
+      "class_code": "0111",
+      "parent_code": "0111",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes all forms of growing of cereals, leguminous crops and oil seeds in open fields, for obtaining crops or for seed production. The growing of these crops is often combined within agricultural units.\n\nThis class excludes:\n- growing of rice, see 0112\n- growing of sweet corn, see 0113\n- growing of maize, lupines, kale for fodder, see 0119\n- growing of oleaginous fruits, see 0126",
+      "hierarchy": {
+        "section": {
+          "code": "A",
+          "description": "Agriculture, forestry and fishing"
+        },
+        "division": {
+          "code": "01",
+          "description": "Crop and animal production, hunting and related service activities"
+        },
+        "group": {
+          "code": "011",
+          "description": "Growing of non-perennial crops"
+        },
+        "class": {
+          "code": "0111",
+          "description": "Growing of cereals (except rice), leguminous crops and oil seeds"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "0111",
+        "mappings": [
+          {
+            "nic2008_class": "0111",
+            "is_partial": false,
+            "description": "Growing of cereals (except rice), leguminous crops and oil seeds",
+            "subclasses": [
+              {
+                "code": "01111",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of wheat"
+              },
+              {
+                "code": "01112",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of jowar, bajra and millets"
+              },
+              {
+                "code": "01113",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other cereals"
+              },
+              {
+                "code": "01114",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of pulses (dal) and other leguminous crops such as peas and beans, not used as oilseeds"
+              },
+              {
+                "code": "01115",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of mustard oil seed"
+              },
+              {
+                "code": "01116",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of groundnut oil seed"
+              },
+              {
+                "code": "01117",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of sunflower oil seed"
+              },
+              {
+                "code": "01118",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of soya bean oil seed"
+              },
+              {
+                "code": "01119",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other oil seeds"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "011105",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Growing of pulses (dal) and other leguminous crops such as peas and beans, not used as oilseeds",
+      "section": "A",
+      "section_title": "Agriculture, forestry and fishing",
+      "division": "01",
+      "group": "011",
+      "class_code": "0111",
+      "parent_code": "0111",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes all forms of growing of cereals, leguminous crops and oil seeds in open fields, for obtaining crops or for seed production. The growing of these crops is often combined within agricultural units.\n\nThis class excludes:\n- growing of rice, see 0112\n- growing of sweet corn, see 0113\n- growing of maize, lupines, kale for fodder, see 0119\n- growing of oleaginous fruits, see 0126",
+      "hierarchy": {
+        "section": {
+          "code": "A",
+          "description": "Agriculture, forestry and fishing"
+        },
+        "division": {
+          "code": "01",
+          "description": "Crop and animal production, hunting and related service activities"
+        },
+        "group": {
+          "code": "011",
+          "description": "Growing of non-perennial crops"
+        },
+        "class": {
+          "code": "0111",
+          "description": "Growing of cereals (except rice), leguminous crops and oil seeds"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "0111",
+        "mappings": [
+          {
+            "nic2008_class": "0111",
+            "is_partial": false,
+            "description": "Growing of cereals (except rice), leguminous crops and oil seeds",
+            "subclasses": [
+              {
+                "code": "01111",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of wheat"
+              },
+              {
+                "code": "01112",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of jowar, bajra and millets"
+              },
+              {
+                "code": "01113",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other cereals"
+              },
+              {
+                "code": "01114",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of pulses (dal) and other leguminous crops such as peas and beans, not used as oilseeds"
+              },
+              {
+                "code": "01115",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of mustard oil seed"
+              },
+              {
+                "code": "01116",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of groundnut oil seed"
+              },
+              {
+                "code": "01117",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of sunflower oil seed"
+              },
+              {
+                "code": "01118",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of soya bean oil seed"
+              },
+              {
+                "code": "01119",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other oil seeds"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "011106",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Growing of Rapeseed and Mustard",
+      "section": "A",
+      "section_title": "Agriculture, forestry and fishing",
+      "division": "01",
+      "group": "011",
+      "class_code": "0111",
+      "parent_code": "0111",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes all forms of growing of cereals, leguminous crops and oil seeds in open fields, for obtaining crops or for seed production. The growing of these crops is often combined within agricultural units.\n\nThis class excludes:\n- growing of rice, see 0112\n- growing of sweet corn, see 0113\n- growing of maize, lupines, kale for fodder, see 0119\n- growing of oleaginous fruits, see 0126",
+      "hierarchy": {
+        "section": {
+          "code": "A",
+          "description": "Agriculture, forestry and fishing"
+        },
+        "division": {
+          "code": "01",
+          "description": "Crop and animal production, hunting and related service activities"
+        },
+        "group": {
+          "code": "011",
+          "description": "Growing of non-perennial crops"
+        },
+        "class": {
+          "code": "0111",
+          "description": "Growing of cereals (except rice), leguminous crops and oil seeds"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "0111",
+        "mappings": [
+          {
+            "nic2008_class": "0111",
+            "is_partial": false,
+            "description": "Growing of cereals (except rice), leguminous crops and oil seeds",
+            "subclasses": [
+              {
+                "code": "01111",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of wheat"
+              },
+              {
+                "code": "01112",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of jowar, bajra and millets"
+              },
+              {
+                "code": "01113",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other cereals"
+              },
+              {
+                "code": "01114",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of pulses (dal) and other leguminous crops such as peas and beans, not used as oilseeds"
+              },
+              {
+                "code": "01115",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of mustard oil seed"
+              },
+              {
+                "code": "01116",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of groundnut oil seed"
+              },
+              {
+                "code": "01117",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of sunflower oil seed"
+              },
+              {
+                "code": "01118",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of soya bean oil seed"
+              },
+              {
+                "code": "01119",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other oil seeds"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "011107",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Growing of Groundnut",
+      "section": "A",
+      "section_title": "Agriculture, forestry and fishing",
+      "division": "01",
+      "group": "011",
+      "class_code": "0111",
+      "parent_code": "0111",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes all forms of growing of cereals, leguminous crops and oil seeds in open fields, for obtaining crops or for seed production. The growing of these crops is often combined within agricultural units.\n\nThis class excludes:\n- growing of rice, see 0112\n- growing of sweet corn, see 0113\n- growing of maize, lupines, kale for fodder, see 0119\n- growing of oleaginous fruits, see 0126",
+      "hierarchy": {
+        "section": {
+          "code": "A",
+          "description": "Agriculture, forestry and fishing"
+        },
+        "division": {
+          "code": "01",
+          "description": "Crop and animal production, hunting and related service activities"
+        },
+        "group": {
+          "code": "011",
+          "description": "Growing of non-perennial crops"
+        },
+        "class": {
+          "code": "0111",
+          "description": "Growing of cereals (except rice), leguminous crops and oil seeds"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "0111",
+        "mappings": [
+          {
+            "nic2008_class": "0111",
+            "is_partial": false,
+            "description": "Growing of cereals (except rice), leguminous crops and oil seeds",
+            "subclasses": [
+              {
+                "code": "01111",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of wheat"
+              },
+              {
+                "code": "01112",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of jowar, bajra and millets"
+              },
+              {
+                "code": "01113",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other cereals"
+              },
+              {
+                "code": "01114",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of pulses (dal) and other leguminous crops such as peas and beans, not used as oilseeds"
+              },
+              {
+                "code": "01115",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of mustard oil seed"
+              },
+              {
+                "code": "01116",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of groundnut oil seed"
+              },
+              {
+                "code": "01117",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of sunflower oil seed"
+              },
+              {
+                "code": "01118",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of soya bean oil seed"
+              },
+              {
+                "code": "01119",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other oil seeds"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "011108",
+      "level": 6,
+      "level_name": "Sub-Class",
+      "description": "Growing of Soyabean",
+      "section": "A",
+      "section_title": "Agriculture, forestry and fishing",
+      "division": "01",
+      "group": "011",
+      "class_code": "0111",
+      "parent_code": "0111",
+      "explanatory_note": null,
+      "class_explanatory_note": "This class includes all forms of growing of cereals, leguminous crops and oil seeds in open fields, for obtaining crops or for seed production. The growing of these crops is often combined within agricultural units.\n\nThis class excludes:\n- growing of rice, see 0112\n- growing of sweet corn, see 0113\n- growing of maize, lupines, kale for fodder, see 0119\n- growing of oleaginous fruits, see 0126",
+      "hierarchy": {
+        "section": {
+          "code": "A",
+          "description": "Agriculture, forestry and fishing"
+        },
+        "division": {
+          "code": "01",
+          "description": "Crop and animal production, hunting and related service activities"
+        },
+        "group": {
+          "code": "011",
+          "description": "Growing of non-perennial crops"
+        },
+        "class": {
+          "code": "0111",
+          "description": "Growing of cereals (except rice), leguminous crops and oil seeds"
+        }
+      },
+      "children": [],
+      "crosswalk": {
+        "raw_mapping": "0111",
+        "mappings": [
+          {
+            "nic2008_class": "0111",
+            "is_partial": false,
+            "description": "Growing of cereals (except rice), leguminous crops and oil seeds",
+            "subclasses": [
+              {
+                "code": "01111",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of wheat"
+              },
+              {
+                "code": "01112",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of jowar, bajra and millets"
+              },
+              {
+                "code": "01113",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other cereals"
+              },
+              {
+                "code": "01114",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of pulses (dal) and other leguminous crops such as peas and beans, not used as oilseeds"
+              },
+              {
+                "code": "01115",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of mustard oil seed"
+              },
+              {
+                "code": "01116",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of groundnut oil seed"
+              },
+              {
+                "code": "01117",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of sunflower oil seed"
+              },
+              {
+                "code": "01118",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of soya bean oil seed"
+              },
+              {
+                "code": "01119",
+                "level": 5,
+                "level_name": "Sub-Class",
+                "description": "Growing of other oil seeds"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sample_crosswalks": [
+    {
+      "from": "nic2008",
+      "to": "nic2025",
+      "queried_code": "2610",
+      "resolved_via_class": null,
+      "source_record": {
+        "code": "2610",
+        "level": 4,
+        "level_name": "Class",
+        "description": "Manufacture of electronic components and boards"
+      },
+      "mappings": [
+        {
+          "nic2025_class": "2611",
+          "is_partial": true,
+          "raw_mapping": "2610(p)",
+          "description": "Manufacture of solar cells, solar panels and photovoltaic inverters",
+          "section": "C",
+          "subclasses": [
+            {
+              "code": "261101",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Manufacture of solar cells"
+            },
+            {
+              "code": "261102",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Manufacture of solar panels"
+            },
+            {
+              "code": "261103",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Manufacture of photovoltaic/solar inverters"
+            }
+          ]
+        },
+        {
+          "nic2025_class": "2619",
+          "is_partial": true,
+          "raw_mapping": "2610(p)",
+          "description": "Manufacture of other electronic components and boards",
+          "section": "C",
+          "subclasses": [
+            {
+              "code": "261901",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Manufacture of electronic capacitors, resistors, chokes, coils, transformers (electronic) and similar components"
+            },
+            {
+              "code": "261902",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Manufacture of electron tubes, diodes, transistors and related discrete devices"
+            },
+            {
+              "code": "261903",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Manufacture of integrated circuits (analog, digital or hybrid), including Application Specific IC (ASIC)"
+            },
+            {
+              "code": "261904",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Manufacture of bare printed circuit boards, loading of components onto printed circuit boards; manufacture of interface cards (e.g. sound, video, controllers, network, modems)"
+            },
+            {
+              "code": "261905",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Manufacture of display components (plasma, polymer, LCD, LED)"
+            },
+            {
+              "code": "261906",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Manufacture of wafers, semiconductors and fabricated components such as microprocessors, microcontrollers, system-on-chip (SoC) devices, FPGA, Memories, RFIC, MMIC"
+            },
+            {
+              "code": "261907",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Manufacture of Space Grade electronic components"
+            },
+            {
+              "code": "261908",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Manufacture of printer cables, monitor cables, USB cables with connectors"
+            },
+            {
+              "code": "261999",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Manufacture of other electronic components n.e.c, including Manufacture of inductors; Manufacture of electronic crystals and crystal assemblies; Manufacture of solenids, switches and transducers for electronic applications"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "nic2008",
+      "to": "nic2025",
+      "queried_code": "6201",
+      "resolved_via_class": null,
+      "source_record": {
+        "code": "6201",
+        "level": 4,
+        "level_name": "Class",
+        "description": "Computer programming activities"
+      },
+      "mappings": [
+        {
+          "nic2025_class": "6211",
+          "is_partial": true,
+          "raw_mapping": "6201(p)",
+          "description": "Development of video games, video game software, and video game software tools",
+          "section": "K",
+          "subclasses": [
+            {
+              "code": "621100",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Development of video games, video game software, and video game software tools"
+            }
+          ]
+        },
+        {
+          "nic2025_class": "6219",
+          "is_partial": true,
+          "raw_mapping": "6201(p)",
+          "description": "Other computer programming activities",
+          "section": "K",
+          "subclasses": [
+            {
+              "code": "621901",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Computer programming for third parties (clients) not including AI/ ML and cybersecurity applications"
+            },
+            {
+              "code": "621902",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Computer AI/ ML programming for third parties (clients)"
+            },
+            {
+              "code": "621903",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Computer Cybersecurity programming for clients"
+            },
+            {
+              "code": "621904",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Web-page designing"
+            },
+            {
+              "code": "621999",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Other computer programming activities n.e.c."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "nic2008",
+      "to": "nic2025",
+      "queried_code": "3510",
+      "resolved_via_class": null,
+      "source_record": {
+        "code": "3510",
+        "level": 4,
+        "level_name": "Class",
+        "description": "Electric power generation, transmission and distribution"
+      },
+      "mappings": [
+        {
+          "nic2025_class": "3511",
+          "is_partial": true,
+          "raw_mapping": "3510(p)",
+          "description": "Electric power generation activities from non-renewable sources",
+          "section": "D",
+          "subclasses": [
+            {
+              "code": "351101",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Electric power generation using coal"
+            },
+            {
+              "code": "351102",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Electric power generation using petroleum products"
+            },
+            {
+              "code": "351103",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Electric power generation using Natural Gas"
+            },
+            {
+              "code": "351104",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Electric power generation using nuclear energy (Emission free non-renewables)"
+            },
+            {
+              "code": "351199",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Electric power generation using other non-renewable sources n.e.c."
+            }
+          ]
+        },
+        {
+          "nic2025_class": "3512",
+          "is_partial": true,
+          "raw_mapping": "3510(p)",
+          "description": "Electric power generation activities from renewable sources",
+          "section": "D",
+          "subclasses": [
+            {
+              "code": "351201",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Electric power generation using hydropower"
+            },
+            {
+              "code": "351202",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Electric power generation using solar energy"
+            },
+            {
+              "code": "351203",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Electric power generation using wind"
+            },
+            {
+              "code": "351204",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Electric power generation using green hydrogen"
+            },
+            {
+              "code": "351205",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Electric power generation using biofuels"
+            },
+            {
+              "code": "351299",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Electric power generation activities using other renewable sources n.e.c."
+            }
+          ]
+        },
+        {
+          "nic2025_class": "3513",
+          "is_partial": true,
+          "raw_mapping": "3510(p)",
+          "description": "Electric power transmission and distribution activities",
+          "section": "D",
+          "subclasses": [
+            {
+              "code": "351301",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Operation of transmission systems delivering electricity from generation to distribution"
+            },
+            {
+              "code": "351302",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Operation of distribution systems delivering electricity from generation or transmission (including independent transmission) to end users (e.g. lines, poles, meters, and wiring)"
+            },
+            {
+              "code": "351303",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Operation of charging facilities or stations for electric vehicles, e.g. electric cars, motorcycles, scooters and bicycles"
+            },
+            {
+              "code": "351399",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Other electric power transmission, storage and distribution activities n.e.c."
+            }
+          ]
+        },
+        {
+          "nic2025_class": "3540",
+          "is_partial": true,
+          "raw_mapping": "3510(p)+3520(p)",
+          "description": "Activities of brokers and agents for electric power and natural gas",
+          "section": "D",
+          "subclasses": [
+            {
+              "code": "354000",
+              "level": 6,
+              "level_name": "Sub-Class",
+              "description": "Activities of brokers and agents for electric power and natural gas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "nic2025",
+      "to": "nic2008",
+      "queried_code": "4772",
+      "resolved_via_class": null,
+      "source_record": {
+        "code": "4772",
+        "level": 4,
+        "level_name": "Class",
+        "description": "Retail sale of pharmaceutical and medical goods, cosmetic and toilet articles",
+        "section": "G"
+      },
+      "raw_mapping": "4772(p)+4789(p)+4791(p)+4799(p)",
+      "mappings": [
+        {
+          "nic2008_class": "4772",
+          "is_partial": true,
+          "description": "Retail sale of pharmaceutical and medical goods, cosmetic and toilet articles in specialized stores",
+          "subclasses": [
+            {
+              "code": "47721",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Retail sale of pharmaceuticals, medical and orthopedic goods and toilet articles"
+            },
+            {
+              "code": "47722",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Retail sale of perfumery and cosmetic articles"
+            }
+          ]
+        },
+        {
+          "nic2008_class": "4789",
+          "is_partial": true,
+          "description": "Retail sale via stalls and markets of other goods",
+          "subclasses": [
+            {
+              "code": "47890",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Retail sale via stalls and markets of other goods"
+            }
+          ]
+        },
+        {
+          "nic2008_class": "4791",
+          "is_partial": true,
+          "description": "Retail sale via mail order houses or via Internet",
+          "subclasses": [
+            {
+              "code": "47911",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Retail sale via mail order houses"
+            },
+            {
+              "code": "47912",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Retail sale via e-commerce"
+            }
+          ]
+        },
+        {
+          "nic2008_class": "4799",
+          "is_partial": true,
+          "description": "Other retail sale not in stores, stalls or markets",
+          "subclasses": [
+            {
+              "code": "47990",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Other retail sale not in stores, stalls or markets"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "nic2025",
+      "to": "nic2008",
+      "queried_code": "0330",
+      "resolved_via_class": null,
+      "source_record": {
+        "code": "0330",
+        "level": 4,
+        "level_name": "Class",
+        "description": "Support activities for fishing and aquaculture",
+        "section": "A"
+      },
+      "raw_mapping": "0311(p)+0312(p)+0321(p)+0322(p)",
+      "mappings": [
+        {
+          "nic2008_class": "0311",
+          "is_partial": true,
+          "description": "Marine fishing",
+          "subclasses": [
+            {
+              "code": "03111",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Fishing on a commercial basis including taking of marine crustaceans and molluscs in ocean and coastal waters"
+            },
+            {
+              "code": "03112",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Gathering of other marine organisms and materials such as natural pearls, sponges, coral and algae"
+            },
+            {
+              "code": "03113",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Activities of vessels engaged in fishing and in processing and preserving of fish"
+            }
+          ]
+        },
+        {
+          "nic2008_class": "0312",
+          "is_partial": true,
+          "description": "Freshwater fishing",
+          "subclasses": [
+            {
+              "code": "03121",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Fishing and taking of freshwater crustaceans and molluscs on a commercial basis in inland waters"
+            },
+            {
+              "code": "03122",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Taking and gathering of freshwater aquatic animals"
+            }
+          ]
+        },
+        {
+          "nic2008_class": "0321",
+          "is_partial": true,
+          "description": "Marine aquaculture",
+          "subclasses": [
+            {
+              "code": "03211",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Fish farming in sea water including farming of marine ornamental fish"
+            },
+            {
+              "code": "03212",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Culture of crustaceans, bivalves, other mollusks and other aquatic animals in sea water"
+            },
+            {
+              "code": "03213",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Growing of edible seaweeds"
+            },
+            {
+              "code": "03214",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Aquaculture activities in brackish waters and in salt water filled tanks or reservoirs"
+            },
+            {
+              "code": "03215",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Operation of fish hatcheries (marine)"
+            },
+            {
+              "code": "03219",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Other marine aquaculture, n.e.c"
+            }
+          ]
+        },
+        {
+          "nic2008_class": "0322",
+          "is_partial": true,
+          "description": "Freshwater aquaculture",
+          "subclasses": [
+            {
+              "code": "03221",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Fish farming in freshwater including farming of freshwater ornamental fish"
+            },
+            {
+              "code": "03222",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Culture of freshwater crustaceans, bivalves, other mollusks and other aquatic animals"
+            },
+            {
+              "code": "03223",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Operation of fish hatcheries (fresh-water)"
+            },
+            {
+              "code": "03229",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Other freshwater aquaculture activities, n.e.c."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "nic2025",
+      "to": "nic2008",
+      "queried_code": "011101",
+      "resolved_via_class": "0111",
+      "source_record": {
+        "code": "011101",
+        "level": 6,
+        "level_name": "Sub-Class",
+        "description": "Growing of wheat",
+        "section": "A"
+      },
+      "raw_mapping": "0111",
+      "mappings": [
+        {
+          "nic2008_class": "0111",
+          "is_partial": false,
+          "description": "Growing of cereals (except rice), leguminous crops and oil seeds",
+          "subclasses": [
+            {
+              "code": "01111",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Growing of wheat"
+            },
+            {
+              "code": "01112",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Growing of jowar, bajra and millets"
+            },
+            {
+              "code": "01113",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Growing of other cereals"
+            },
+            {
+              "code": "01114",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Growing of pulses (dal) and other leguminous crops such as peas and beans, not used as oilseeds"
+            },
+            {
+              "code": "01115",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Growing of mustard oil seed"
+            },
+            {
+              "code": "01116",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Growing of groundnut oil seed"
+            },
+            {
+              "code": "01117",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Growing of sunflower oil seed"
+            },
+            {
+              "code": "01118",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Growing of soya bean oil seed"
+            },
+            {
+              "code": "01119",
+              "level": 5,
+              "level_name": "Sub-Class",
+              "description": "Growing of other oil seeds"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

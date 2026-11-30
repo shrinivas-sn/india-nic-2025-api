@@ -1,0 +1,32 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const distDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'dist');
+
+test('dist contains prerendered pages and 404.html with filled #root and noindex', () => {
+  const expectedFiles = [
+    'index.html',
+    'docs/index.html',
+    'playground/index.html',
+    'guides/index.html',
+    'status/index.html',
+    'guides/nic-2025-6-digit-structure/index.html',
+    'guides/nic-2008-to-nic-2025-crosswalk/index.html',
+    'guides/mospi-gsdd-attribution-and-provenance/index.html',
+    '404.html',
+  ];
+
+  for (const rel of expectedFiles) {
+    const full = path.join(distDir, rel);
+    assert.ok(fs.existsSync(full), `Missing prerendered file: ${rel}`);
+    const html = fs.readFileSync(full, 'utf8');
+    assert.ok(!html.includes('<div id="root"></div>'), `${rel} has empty #root`);
+    assert.match(html, /<h1\b[^>]*>[\s\S]+?<\/h1>/, `${rel} missing h1`);
+  }
+
+  const notFound = fs.readFileSync(path.join(distDir, '404.html'), 'utf8');
+  assert.match(notFound, /<meta name="robots" content="noindex"/i);
+});

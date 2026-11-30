@@ -1,0 +1,32 @@
+export const PAGE_META = {
+  '/': {
+    title: 'India NIC-2025 API: 6-digit codes & crosswalk',
+    description:
+      "Free, keyless REST API for India's NIC-2025 classification (1,887 6-digit Sub-Classes), NIC-2008 hierarchy, and MoSPI 4-digit crosswalk.",
+  },
+  '/docs': {
+    title: 'API Documentation — India NIC-2025 API',
+    description:
+      'REST endpoint reference, response envelopes, error codes, rate limits, and MoSPI GSDD 2026 Category A attribution for India NIC-2025 API.',
+  },
+  '/playground': {
+    title: 'Interactive API Playground — India NIC-2025 API',
+    description:
+      'Query live /v1/nic2025, /v1/nic2008, /v1/crosswalk, and /v1/sections endpoints with instant JSON inspection and copyable snippets.',
+  },
+  '/guides': {
+    title: 'Technical Guides — India NIC-2025 API',
+    description:
+      'Guides on NIC-2025 6-digit Sub-Classes, NIC-2008 to NIC-2025 4-digit concordance splits, and MoSPI GSDD 2026 attribution.',
+  },
+  '/status': {
+    title: 'Service Status & Provenance — India NIC-2025 API',
+    description:
+      'Live /health probe, MoSPI source SHA-256 checksums, Last-Modified timestamps, and verified NIC-2025 and NIC-2008 record counts.',
+  },
+};
+
+export const NOT_FOUND_META = {
+  title: 'Page not found — India NIC-2025 API',
+  description: 'The requested page does not exist on the India NIC-2025 API portal.',
+};
