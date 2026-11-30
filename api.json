@@ -4,7 +4,7 @@
   "name": "India NIC-2025 API",
   "one_liner": "Free, keyless REST API for India's NIC-2025 (6-digit Sub-Classes), NIC-2008 hierarchy, and MoSPI's 4-digit concordance crosswalk",
   "category": "Government",
-  "repo": null,
+  "repo": "https://github.com/shrinivas-sn/india-nic-2025-api",
   "source": {
     "name": "National Statistics Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI), Government of India",
     "url": "https://www.mospi.gov.in/CODEFINDER2025",
