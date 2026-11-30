@@ -22,14 +22,42 @@
     "storage": "committed-json"
   },
   "deploy": {
-    "portal_url": null,
-    "api_base_url": null,
+    "portal_url": "https://india-nic-2025-api.vercel.app",
+    "api_base_url": "https://india-nic-2025-api.vercel.app",
     "health_path": "/health",
     "warmup_path": "/v1/meta"
   },
-  "routes": [],
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/v1/nic2025?q=wheat&level=6", "base": "api", "kind": "api" },
+    { "path": "/v1/nic2025/011101", "base": "api", "kind": "api" },
+    { "path": "/v1/nic2008?q=wheat&level=5", "base": "api", "kind": "api" },
+    { "path": "/v1/nic2008/2610", "base": "api", "kind": "api" },
+    { "path": "/v1/crosswalk?from=nic2008&code=2610", "base": "api", "kind": "api" },
+    { "path": "/v1/sections", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
   "submission": {
     "terms": ["nic 2025", "nic 2008", "india industry classification", "mospi nic crosswalk"],
-    "targets": []
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": null,
+        "row": {
+          "title": "India NIC-2025",
+          "url": "https://india-nic-2025-api.vercel.app/docs",
+          "description": "Official MoSPI NIC-2025 (1,887 6-digit codes), NIC-2008, and 4-digit concordance crosswalk",
+          "category": "Government",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
   }
 }
