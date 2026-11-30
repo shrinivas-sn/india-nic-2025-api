@@ -1,0 +1,35 @@
+{
+  "manifest_version": 1,
+  "slug": "india-nic-2025",
+  "name": "India NIC-2025 API",
+  "one_liner": "Free, keyless REST API for India's NIC-2025 (6-digit Sub-Classes), NIC-2008 hierarchy, and MoSPI's 4-digit concordance crosswalk",
+  "category": "Government",
+  "repo": null,
+  "source": {
+    "name": "National Statistics Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI), Government of India",
+    "url": "https://www.mospi.gov.in/CODEFINDER2025",
+    "license": "MoSPI Copyright Policy (mospi.gov.in/CopyrightPolicy) / GSDD 2026 Category A: free access, reproduction, adaptation, and reuse with attribution"
+  },
+  "not_provided": [
+    "6-digit to 5-digit Sub-Class direct concordance (MoSPI publishes official concordance strictly at the 4-digit Class level)",
+    "Company-level CIN/GSTIN/Udyam entity filings mapped to NIC codes",
+    "UN ISIC Rev. 5 global code tables outside India's NIC-2025 adaptation"
+  ],
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "committed-json"
+  },
+  "deploy": {
+    "portal_url": null,
+    "api_base_url": null,
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [],
+  "submission": {
+    "terms": ["nic 2025", "nic 2008", "india industry classification", "mospi nic crosswalk"],
+    "targets": []
+  }
+}
