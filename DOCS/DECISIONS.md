@@ -31,3 +31,8 @@ Decisions for `india-nic-2025-api`. Written before the code that follows them.
   - Differentiated from `CODEFINDER2025`, `worldoftaxonomy.ai`, `olaw.in`, `instafinancials.com`, and all sibling APIs: cool drafting canvas (`#F3F5F8`), crisp card surface (`#FFFFFF`), recessed header (`#EAEFF5`), Prussian blueprint ink (`#0F1B2D`), steel slate (`#475569`), deep teal-cyan accent (`#0E5A6F`), calibration amber (`#B45309`) for `(p)` partial-split badges, hairline border (`#CBD5E1`). Typography: `Space Grotesk` (headings), `IBM Plex Sans` (body), `IBM Plex Mono` (codes, formulas, JSON). Light-mode only.
 - **Implementation Workflow Choice (Stage 4b/4c):** Executing the bite-sized TDD plan directly in-session (`executing-plans` + `test-driven-development`), committing each verified unit cleanly on `main`.
 
+## 2026-11-30 — Quality Gates & Verification Audit (Stage 4d & 4e)
+
+- **Quality Gates (real-data-gate, no-ai-slop, no-ai-slop-writing, security/code-reviewer, prod-bug-auditor) — attempt 1: STARTED**
+
+
