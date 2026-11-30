@@ -1,0 +1,610 @@
+[
+  {
+    "code": "A",
+    "description": "Agriculture, forestry and fishing",
+    "divisions": [
+      {
+        "code": "01",
+        "description": "Crop and animal production, hunting and related service activities"
+      },
+      {
+        "code": "02",
+        "description": "Forestry and logging"
+      },
+      {
+        "code": "03",
+        "description": "Fishing and aquaculture"
+      }
+    ],
+    "counts": {
+      "divisions": 3,
+      "groups": 14,
+      "classes": 39,
+      "subclasses": 115
+    }
+  },
+  {
+    "code": "B",
+    "description": "Mining and quarrying",
+    "divisions": [
+      {
+        "code": "05",
+        "description": "Mining of coal and lignite"
+      },
+      {
+        "code": "06",
+        "description": "Extraction of crude petroleum and natural gas"
+      },
+      {
+        "code": "07",
+        "description": "Mining of metal ores"
+      },
+      {
+        "code": "08",
+        "description": "Other mining and quarrying"
+      },
+      {
+        "code": "09",
+        "description": "Mining support service activities"
+      }
+    ],
+    "counts": {
+      "divisions": 5,
+      "groups": 10,
+      "classes": 14,
+      "subclasses": 56
+    }
+  },
+  {
+    "code": "C",
+    "description": "Manufacturing",
+    "divisions": [
+      {
+        "code": "10",
+        "description": "Manufacture of food products"
+      },
+      {
+        "code": "11",
+        "description": "Manufacture of beverages"
+      },
+      {
+        "code": "12",
+        "description": "Manufacture of tobacco products"
+      },
+      {
+        "code": "13",
+        "description": "Manufacture of textiles"
+      },
+      {
+        "code": "14",
+        "description": "Manufacture of wearing apparel"
+      },
+      {
+        "code": "15",
+        "description": "Manufacture of leather and related products"
+      },
+      {
+        "code": "16",
+        "description": "Manufacture of wood and products of wood and cork, except furniture; Manufacture of articles of straw and plaiting materials"
+      },
+      {
+        "code": "17",
+        "description": "Manufacture of paper and paper products"
+      },
+      {
+        "code": "18",
+        "description": "Printing and reproduction of recorded media"
+      },
+      {
+        "code": "19",
+        "description": "Manufacture of coke and refined petroleum products"
+      },
+      {
+        "code": "20",
+        "description": "Manufacture of Chemical and Chemical Products"
+      },
+      {
+        "code": "21",
+        "description": "Manufacture of basic pharmaceutical products and pharmaceutical preparations"
+      },
+      {
+        "code": "22",
+        "description": "Manufacture of rubber and plastic products"
+      },
+      {
+        "code": "23",
+        "description": "Manufacture of other non-metallic mineral products"
+      },
+      {
+        "code": "24",
+        "description": "Manufacture of basic metals"
+      },
+      {
+        "code": "25",
+        "description": "Manufacture of fabricated metal products, except machinery and equipment"
+      },
+      {
+        "code": "26",
+        "description": "Manufacture of computer, electronic and optical products"
+      },
+      {
+        "code": "27",
+        "description": "Manufacture of electrical equipment"
+      },
+      {
+        "code": "28",
+        "description": "Manufacture of machinery and equipment n.e.c."
+      },
+      {
+        "code": "29",
+        "description": "Manufacture of motor vehicles, trailers and semi-trailers"
+      },
+      {
+        "code": "30",
+        "description": "Manufacture of other transport equipment"
+      },
+      {
+        "code": "31",
+        "description": "Manufacture of furniture"
+      },
+      {
+        "code": "32",
+        "description": "Other manufacturing"
+      },
+      {
+        "code": "33",
+        "description": "Repair, maintenance and installation of machinery and equipment"
+      }
+    ],
+    "counts": {
+      "divisions": 24,
+      "groups": 70,
+      "classes": 141,
+      "subclasses": 745
+    }
+  },
+  {
+    "code": "D",
+    "description": "Electricity, gas, steam and air conditioning supply",
+    "divisions": [
+      {
+        "code": "35",
+        "description": "Electricity, gas, steam and air conditioning supply"
+      }
+    ],
+    "counts": {
+      "divisions": 1,
+      "groups": 4,
+      "classes": 6,
+      "subclasses": 24
+    }
+  },
+  {
+    "code": "E",
+    "description": "Water supply; sewerage, waste management and remediation activities",
+    "divisions": [
+      {
+        "code": "36",
+        "description": "Water collection, treatment and supply"
+      },
+      {
+        "code": "37",
+        "description": "Sewerage"
+      },
+      {
+        "code": "39",
+        "description": "Remediation and other waste management service activities"
+      }
+    ],
+    "counts": {
+      "divisions": 3,
+      "groups": 6,
+      "classes": 8,
+      "subclasses": 44
+    }
+  },
+  {
+    "code": "F",
+    "description": "Construction",
+    "divisions": [
+      {
+        "code": "41",
+        "description": "Construction of residential and non-residential buildings"
+      },
+      {
+        "code": "42",
+        "description": "Civil engineering"
+      },
+      {
+        "code": "43",
+        "description": "Specialized construction activities"
+      }
+    ],
+    "counts": {
+      "divisions": 3,
+      "groups": 9,
+      "classes": 12,
+      "subclasses": 56
+    }
+  },
+  {
+    "code": "G",
+    "description": "Wholesale and retail trade",
+    "divisions": [
+      {
+        "code": "46",
+        "description": "Wholesale trade"
+      },
+      {
+        "code": "47",
+        "description": "Retail trade"
+      }
+    ],
+    "counts": {
+      "divisions": 2,
+      "groups": 17,
+      "classes": 41,
+      "subclasses": 234
+    }
+  },
+  {
+    "code": "H",
+    "description": "Transportation and storage",
+    "divisions": [
+      {
+        "code": "49",
+        "description": "Land transport and transport via pipelines"
+      },
+      {
+        "code": "50",
+        "description": "Water transport"
+      },
+      {
+        "code": "51",
+        "description": "Air Transport"
+      },
+      {
+        "code": "52",
+        "description": "Warehousing and support activities for transportation"
+      },
+      {
+        "code": "53",
+        "description": "Postal and courier activities"
+      }
+    ],
+    "counts": {
+      "divisions": 5,
+      "groups": 13,
+      "classes": 23,
+      "subclasses": 73
+    }
+  },
+  {
+    "code": "I",
+    "description": "Accommodation and food service activities",
+    "divisions": [
+      {
+        "code": "55",
+        "description": "Accommodation"
+      },
+      {
+        "code": "56",
+        "description": "Food and beverage service activities"
+      }
+    ],
+    "counts": {
+      "divisions": 2,
+      "groups": 9,
+      "classes": 10,
+      "subclasses": 31
+    }
+  },
+  {
+    "code": "J",
+    "description": "Publishing of books, newspapers, periodicals and other publishing activities",
+    "divisions": [
+      {
+        "code": "58",
+        "description": "Publishing activities"
+      },
+      {
+        "code": "59",
+        "description": "Motion picture, video and television programme production, sound recording and music publishing activities"
+      },
+      {
+        "code": "60",
+        "description": "Programming, broadcasting, news agency and other content distribution activities"
+      }
+    ],
+    "counts": {
+      "divisions": 3,
+      "groups": 7,
+      "classes": 15,
+      "subclasses": 41
+    }
+  },
+  {
+    "code": "K",
+    "description": "Telecommunications, computer programming, consultancy, computing infrastructure, and other information service activities",
+    "divisions": [
+      {
+        "code": "61",
+        "description": "Telecommunications"
+      },
+      {
+        "code": "62",
+        "description": "Computer programming, consultancy and related activities"
+      },
+      {
+        "code": "63",
+        "description": "Computing infrastructure, data processing, hosting, and other information service activities"
+      }
+    ],
+    "counts": {
+      "divisions": 3,
+      "groups": 8,
+      "classes": 9,
+      "subclasses": 37
+    }
+  },
+  {
+    "code": "L",
+    "description": "Financial and insurance activities",
+    "divisions": [
+      {
+        "code": "64",
+        "description": "Financial service activities, except insurance and pension funding"
+      },
+      {
+        "code": "65",
+        "description": "Insurance, reinsurance and pension funding, except compulsory social security"
+      },
+      {
+        "code": "66",
+        "description": "Activities auxiliary to financial service and insurance activities"
+      }
+    ],
+    "counts": {
+      "divisions": 3,
+      "groups": 10,
+      "classes": 24,
+      "subclasses": 82
+    }
+  },
+  {
+    "code": "M",
+    "description": "Real estate activities",
+    "divisions": [
+      {
+        "code": "68",
+        "description": "Real estate activities"
+      }
+    ],
+    "counts": {
+      "divisions": 1,
+      "groups": 2,
+      "classes": 3,
+      "subclasses": 13
+    }
+  },
+  {
+    "code": "N",
+    "description": "Professional, scientific and technical activities",
+    "divisions": [
+      {
+        "code": "69",
+        "description": "Legal and accounting activities"
+      },
+      {
+        "code": "70",
+        "description": "Activities of head offices; management consultancy activities"
+      },
+      {
+        "code": "71",
+        "description": "Architectural and engineering activities; technical testing and analysis"
+      },
+      {
+        "code": "72",
+        "description": "Scientific research and development"
+      },
+      {
+        "code": "73",
+        "description": "Activities of advertising, market research and public relations"
+      },
+      {
+        "code": "74",
+        "description": "Other professional, scientific and technical activities"
+      },
+      {
+        "code": "75",
+        "description": "Veterinary activities"
+      }
+    ],
+    "counts": {
+      "divisions": 7,
+      "groups": 16,
+      "classes": 17,
+      "subclasses": 69
+    }
+  },
+  {
+    "code": "O",
+    "description": "Administrative and support service activities",
+    "divisions": [
+      {
+        "code": "77",
+        "description": "Rental and leasing activities"
+      },
+      {
+        "code": "78",
+        "description": "Employment activities"
+      },
+      {
+        "code": "79",
+        "description": "Travel agency, tour operator, and other travel related activities"
+      },
+      {
+        "code": "80",
+        "description": "Investigation and security activities"
+      },
+      {
+        "code": "81",
+        "description": "Services to buildings and landscape activities"
+      },
+      {
+        "code": "82",
+        "description": "Office administrative, office support and other business support activities"
+      }
+    ],
+    "counts": {
+      "divisions": 6,
+      "groups": 18,
+      "classes": 25,
+      "subclasses": 51
+    }
+  },
+  {
+    "code": "P",
+    "description": "Public administration and defence; compulsory social security",
+    "divisions": [
+      {
+        "code": "84",
+        "description": "Public administration and defence; compulsory social security"
+      }
+    ],
+    "counts": {
+      "divisions": 1,
+      "groups": 3,
+      "classes": 8,
+      "subclasses": 17
+    }
+  },
+  {
+    "code": "Q",
+    "description": "Education",
+    "divisions": [
+      {
+        "code": "85",
+        "description": "Education"
+      }
+    ],
+    "counts": {
+      "divisions": 1,
+      "groups": 6,
+      "classes": 12,
+      "subclasses": 40
+    }
+  },
+  {
+    "code": "R",
+    "description": "Human health and social work activities",
+    "divisions": [
+      {
+        "code": "86",
+        "description": "Human health activities"
+      },
+      {
+        "code": "87",
+        "description": "Residential care activities"
+      },
+      {
+        "code": "88",
+        "description": "Social work activities without accommodation"
+      }
+    ],
+    "counts": {
+      "divisions": 3,
+      "groups": 9,
+      "classes": 11,
+      "subclasses": 62
+    }
+  },
+  {
+    "code": "S",
+    "description": "Arts, sports and recreation",
+    "divisions": [
+      {
+        "code": "90",
+        "description": "Arts creation and performing arts activities"
+      },
+      {
+        "code": "91",
+        "description": "Library, archives, museum and other cultural activities"
+      },
+      {
+        "code": "92",
+        "description": "Gambling and betting activities"
+      },
+      {
+        "code": "93",
+        "description": "Sports activities and amusement and recreation activities"
+      }
+    ],
+    "counts": {
+      "divisions": 4,
+      "groups": 10,
+      "classes": 19,
+      "subclasses": 39
+    }
+  },
+  {
+    "code": "T",
+    "description": "Other Service Activities",
+    "divisions": [
+      {
+        "code": "94",
+        "description": "Activities of membership organisations"
+      },
+      {
+        "code": "95",
+        "description": "Repair and maintenance of computers, personal and household goods, and motor vehicles and motorcycles"
+      },
+      {
+        "code": "96",
+        "description": "Personal service activities"
+      }
+    ],
+    "counts": {
+      "divisions": 3,
+      "groups": 12,
+      "classes": 22,
+      "subclasses": 54
+    }
+  },
+  {
+    "code": "U",
+    "description": "Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use",
+    "divisions": [
+      {
+        "code": "97",
+        "description": "Activities of households as employers of domestic personnel"
+      },
+      {
+        "code": "98",
+        "description": "Undifferentiated goods- and services-producing activities of private households for own use"
+      }
+    ],
+    "counts": {
+      "divisions": 2,
+      "groups": 3,
+      "classes": 3,
+      "subclasses": 3
+    }
+  },
+  {
+    "code": "V",
+    "description": "Activities of extraterritorial organizations and bodies",
+    "divisions": [
+      {
+        "code": "99",
+        "description": "Activities of extraterritorial organizations and bodies"
+      }
+    ],
+    "counts": {
+      "divisions": 1,
+      "groups": 1,
+      "classes": 1,
+      "subclasses": 1
+    }
+  }
+]

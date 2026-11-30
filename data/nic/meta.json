@@ -1,0 +1,51 @@
+{
+  "dataset": "India NIC-2025 Industry Classification & NIC-2008 Concordance",
+  "standard_alignment": "UN ISIC Rev. 5",
+  "published_date": "2025-11-18",
+  "fetched_at": "2026-11-30T13:52:22.539Z",
+  "copyright_policy_url": "https://www.mospi.gov.in/CopyrightPolicy",
+  "attribution": "National Statistics Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI), Government of India (mospi.gov.in) — GSDD 2026 Category A",
+  "disclaimer": "Structured JSON index and bidirectional crosswalk adapted from official MoSPI NIC-2025 and NIC-2008 files under GSDD 2026 Category A; does not imply endorsement or association by MoSPI or the Government of India.",
+  "sources": {
+    "nic2025_xlsx": {
+      "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1763618655097_29a4a622-fa4c-47e9-abba-b549e27a1bbb_NIC_2025.xlsx",
+      "sha256": "ad3b8f24a40de5650c9fa8d06a36940c6e3c5d159d4f82d6c5cb3740d4e324c0",
+      "bytes": 213156,
+      "last_modified": "Thu, 20 Nov 2025 06:04:15 GMT"
+    },
+    "nic2008_xlsx": {
+      "url": "https://www.mospi.gov.in/uploads/documents/publicDocuments/1760616763355-NIC_2008.xlsx",
+      "sha256": "7dad3bc665da03df3da73e54b25eb0d08b58ea781204537afe9278a3407c9dba",
+      "bytes": 77938,
+      "last_modified": "Thu, 16 Oct 2025 12:12:43 GMT"
+    },
+    "nic2025_pdf": {
+      "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1763457214315_c3e5d4f3-8e25-4775-85e3-ad42d571652f_NIC_2025_Final.pdf",
+      "sha256": "66bc2babc1e915b670b21a66d556c2933b97f72d9590a50cc535c5e9239fe709",
+      "bytes": 5143225,
+      "last_modified": "Tue, 18 Nov 2025 09:13:34 GMT"
+    }
+  },
+  "counts": {
+    "nic2025": {
+      "sections": 22,
+      "divisions": 86,
+      "groups": 257,
+      "classes": 463,
+      "subclasses": 1887,
+      "total_codes": 2693,
+      "total_nodes_including_sections": 2715
+    },
+    "nic2008": {
+      "divisions": 88,
+      "groups": 238,
+      "classes": 419,
+      "subclasses": 1304,
+      "total_codes": 2049
+    },
+    "crosswalk": {
+      "nic2025_classes_mapped": 463,
+      "nic2008_classes_mapped": 419
+    }
+  }
+}
