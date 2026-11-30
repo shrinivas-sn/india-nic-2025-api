@@ -131,16 +131,35 @@ test('API contract: health, NIC-2025 search/lookup, NIC-2008, crosswalk, section
   assert.equal(metaRes.json.data.counts.nic2025.classes, 463);
   assert.equal(metaRes.json.data.counts.nic2008.total_codes, 2049);
 
-  // Unknown /v1/* route returns JSON 404
-  const unknownV1 = await request(server, '/v1/does-not-exist', { Accept: 'text/html' });
-  assert.equal(unknownV1.status, 404);
-  assert.equal(unknownV1.json.success, false);
-  assert.equal(unknownV1.json.error.code, 'NOT_FOUND');
+  // Unknown /v1 and /v1/* routes return JSON 404 even with Accept: text/html
+  for (const p of ['/v1', '/v1/does-not-exist']) {
+    const unknownV1 = await request(server, p, { Accept: 'text/html' });
+    assert.equal(unknownV1.status, 404);
+    assert.equal(unknownV1.json.success, false);
+    assert.equal(unknownV1.json.error.code, 'NOT_FOUND');
+  }
 
-  // Manifest alignment
+  // Manifest + DocsPage route parity
   const manifest = JSON.parse(await fs.readFile(path.join(projectDir, 'api.json'), 'utf8'));
   assert.equal(manifest.manifest_version, 1);
   assert.equal(manifest.slug, 'india-nic-2025');
+  const docsSrc = await fs.readFile(path.join(projectDir, 'frontend', 'src', 'pages', 'DocsPage.jsx'), 'utf8');
+  const expectedApiRoutes = [
+    '/health',
+    '/v1/nic2025?q=wheat&level=6',
+    '/v1/nic2025/011101',
+    '/v1/nic2008?q=wheat&level=5',
+    '/v1/nic2008/2610',
+    '/v1/crosswalk?from=nic2008&code=2610',
+    '/v1/sections',
+    '/v1/meta',
+  ];
+  for (const routePath of expectedApiRoutes) {
+    const basePath = routePath.split('?')[0].replace(/\/(011101|2610)$/, '/:code');
+    assert.ok(docsSrc.includes(basePath), `DocsPage.jsx missing ${basePath}`);
+    const res = await request(server, routePath);
+    assert.equal(res.status, 200, `API route ${routePath} failed with ${res.status}`);
+  }
   for (const route of manifest.routes.filter((r) => r.kind === 'api')) {
     const res = await request(server, route.path);
     assert.equal(res.status, 200, `manifest route ${route.path} failed with ${res.status}`);

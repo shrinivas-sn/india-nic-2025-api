@@ -17,11 +17,11 @@ export const GUIDES = [
     sections: [
       {
         heading: 'From 5-digit NIC-2008 to 6-digit NIC-2025',
-        content: `MoSPI published NIC-2025 on 18 November 2025, aligned with UN ISIC Rev. 5. While NIC-2008 used ${n08.subclasses.toLocaleString('en-IN')} 5-digit Sub-Classes across ${n08.divisions} divisions, NIC-2025 expands leaf activities to ${n25.subclasses.toLocaleString('en-IN')} 6-digit Sub-Classes (up to 990000) under ${n25.classes} four-digit Classes, ${n25.groups} Groups, ${n25.divisions} Divisions, and ${n25.sections} alphabetical Sections (A through V). Note that this API does not publish UN ISIC Rev. 5 global code tables outside India's NIC-2025 adaptation.`,
+        content: `MoSPI published NIC-2025 on 18 November 2025, aligned with UN ISIC Rev. 5. While NIC-2008 used ${n08.subclasses.toLocaleString('en-IN')} 5-digit Sub-Classes across ${n08.divisions} divisions, NIC-2025 expands leaf activities to ${n25.subclasses.toLocaleString('en-IN')} 6-digit Sub-Classes (up to 990000) under ${n25.classes} four-digit Classes, ${n25.groups} Groups, ${n25.divisions} Divisions, and ${n25.sections} alphabetical Sections (A through V). This API does not publish UN ISIC Rev. 5 global code tables outside India's NIC-2025 adaptation.`,
       },
       {
         heading: 'Searching 6-digit codes and class notes via REST',
-        content: `Each 4-digit Class in NIC_2025.xlsx carries official "This class includes" and "This class excludes" notes (434 Class note blocks total). Querying any 6-digit Sub-Class via /v1/nic2025/:code returns its parent Section, Division, Group, Class, and inherited class explanatory note in one JSON payload.`,
+        content: `In NIC_2025.xlsx, 432 of the ${n25.classes} four-digit Classes carry official "This class includes" and "This class excludes" notes (434 Class note blocks total; 31 Classes have no separate note). Querying any 6-digit Sub-Class via /v1/nic2025/:code returns its parent Section, Division, Group, Class, and inherited class explanatory note in one JSON payload.`,
         code: 'curl -s "https://india-nic-2025-api.vercel.app/v1/nic2025?q=wheat&level=6&limit=5"',
       },
       {

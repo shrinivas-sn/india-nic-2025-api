@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import CustomSelect from '../components/CustomSelect';
 import snapshot from '../generated/snapshot.json';
 
@@ -7,21 +7,24 @@ const n08 = snapshot.meta.counts.nic2008;
 const cwStats = snapshot.crosswalk_stats;
 
 const LEVEL_OPTIONS = [
-  { value: '6', label: 'Level 6 — 6-digit Sub-Class (1,887)' },
-  { value: '4', label: 'Level 4 — 4-digit Class (463)' },
-  { value: '3', label: 'Level 3 — 3-digit Group (257)' },
-  { value: '2', label: 'Level 2 — 2-digit Division (86)' },
+  { value: '6', label: '6 — Sub-Class (1,887)' },
+  { value: '4', label: '4 — Class (463)' },
+  { value: '3', label: '3 — Group (257)' },
+  { value: '2', label: '2 — Division (86)' },
 ];
 
 export default function HomePage() {
   const [mode, setMode] = useState('explore');
   const [query, setQuery] = useState('');
+  const [debouncedQuery, setDebouncedQuery] = useState('');
   const [section, setSection] = useState('');
   const [level, setLevel] = useState('6');
   const [rows, setRows] = useState(snapshot.featured_records);
   const [totalMatched, setTotalMatched] = useState(n25.subclasses);
   const [selectedCode, setSelectedCode] = useState(snapshot.featured_records[0]?.code || '011101');
   const [selectedDetail, setSelectedDetail] = useState(snapshot.featured_records[0] || null);
+  const [detailError, setDetailError] = useState('');
+  const [detailLoading, setDetailLoading] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
 
@@ -32,22 +35,39 @@ export default function HomePage() {
   const [cwLoading, setCwLoading] = useState(false);
   const [cwError, setCwError] = useState('');
 
+  const selectedCodeRef = useRef(selectedCode);
+  selectedCodeRef.current = selectedCode;
+  const cwAbortRef = useRef(null);
+
+  useEffect(() => () => cwAbortRef.current?.abort(), []);
+
+  useEffect(() => {
+    const trimmed = query.trim();
+    if (!trimmed) {
+      setDebouncedQuery('');
+      return undefined;
+    }
+    const timer = setTimeout(() => setDebouncedQuery(trimmed), 220);
+    return () => clearTimeout(timer);
+  }, [query]);
+
   const sectionOptions = useMemo(
     () => snapshot.sections.map((s) => ({ value: s.code, label: `${s.code} — ${s.description}` })),
     [],
   );
 
   useEffect(() => {
-    if (!query && !section && level === '6') {
+    if (!debouncedQuery && !section && level === '6') {
       setRows(snapshot.featured_records);
       setTotalMatched(n25.subclasses);
       setError('');
-      return;
+      setLoading(false);
+      return undefined;
     }
 
     const controller = new AbortController();
     const params = new URLSearchParams({ limit: '25' });
-    if (query.trim()) params.set('q', query.trim());
+    if (debouncedQuery) params.set('q', debouncedQuery);
     if (section) params.set('section', section);
     if (level) params.set('level', level);
 
@@ -56,6 +76,7 @@ export default function HomePage() {
     fetch(`/v1/nic2025?${params.toString()}`, { signal: controller.signal })
       .then((res) => res.json().then((body) => ({ ok: res.ok, body })))
       .then(({ ok, body }) => {
+        if (controller.signal.aborted) return;
         if (!ok || !body.success) {
           setError(body?.error?.message || 'Failed to query NIC-2025 codes.');
           setRows([]);
@@ -64,32 +85,52 @@ export default function HomePage() {
         }
         setRows(body.data);
         setTotalMatched(body.meta?.total_matched ?? body.data.length);
-        if (body.data.length > 0 && !body.data.some((r) => r.code === selectedCode)) {
+        if (body.data.length > 0 && !body.data.some((r) => r.code === selectedCodeRef.current)) {
           setSelectedCode(body.data[0].code);
         }
       })
       .catch((err) => {
         if (err.name !== 'AbortError') setError('Network error while querying /v1/nic2025.');
       })
-      .finally(() => setLoading(false));
+      .finally(() => {
+        if (!controller.signal.aborted) setLoading(false);
+      });
 
     return () => controller.abort();
-  }, [query, section, level, selectedCode]);
+  }, [debouncedQuery, section, level]);
 
   useEffect(() => {
-    if (!selectedCode) return;
+    if (!selectedCode) return undefined;
     const preloaded = snapshot.featured_records.find((r) => r.code === selectedCode);
     if (preloaded) {
       setSelectedDetail(preloaded);
-      return;
+      setDetailError('');
+      setDetailLoading(false);
+      return undefined;
     }
     const controller = new AbortController();
+    setDetailLoading(true);
+    setDetailError('');
     fetch(`/v1/nic2025/${encodeURIComponent(selectedCode)}`, { signal: controller.signal })
-      .then((res) => res.json())
-      .then((body) => {
-        if (body?.success && body.data) setSelectedDetail(body.data);
+      .then((res) => res.json().then((body) => ({ ok: res.ok, body })))
+      .then(({ ok, body }) => {
+        if (controller.signal.aborted) return;
+        if (!ok || !body?.success || !body.data) {
+          setSelectedDetail(null);
+          setDetailError(body?.error?.message || `Failed to load details for NIC-2025 code ${selectedCode}.`);
+          return;
+        }
+        setSelectedDetail(body.data);
       })
-      .catch(() => {});
+      .catch((err) => {
+        if (err.name !== 'AbortError') {
+          setSelectedDetail(null);
+          setDetailError(`Network error while loading NIC-2025 code ${selectedCode}.`);
+        }
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) setDetailLoading(false);
+      });
     return () => controller.abort();
   }, [selectedCode]);
 
@@ -99,11 +140,17 @@ export default function HomePage() {
       setCwError('Enter a 4/5-digit NIC-2008 or 4/6-digit NIC-2025 code.');
       return;
     }
+    cwAbortRef.current?.abort();
+    const controller = new AbortController();
+    cwAbortRef.current = controller;
     setCwLoading(true);
     setCwError('');
-    fetch(`/v1/crosswalk?from=${encodeURIComponent(nextFrom)}&code=${encodeURIComponent(cleanCode)}`)
+    fetch(`/v1/crosswalk?from=${encodeURIComponent(nextFrom)}&code=${encodeURIComponent(cleanCode)}`, {
+      signal: controller.signal,
+    })
       .then((res) => res.json().then((body) => ({ ok: res.ok, body })))
       .then(({ ok, body }) => {
+        if (controller.signal.aborted) return;
         if (!ok || !body.success) {
           setCwError(body?.error?.message || 'Crosswalk lookup failed.');
           setCwResult(null);
@@ -111,12 +158,17 @@ export default function HomePage() {
         }
         setCwResult(body.data);
       })
-      .catch(() => setCwError('Network error while querying /v1/crosswalk.'))
-      .finally(() => setCwLoading(false));
+      .catch((err) => {
+        if (err.name !== 'AbortError') setCwError('Network error while querying /v1/crosswalk.');
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) setCwLoading(false);
+      });
   }
 
   function resetFilters() {
     setQuery('');
+    setDebouncedQuery('');
     setSection('');
     setLevel('6');
   }
@@ -208,7 +260,15 @@ export default function HomePage() {
 
             <div className="chip-row" aria-label="Quick searches">
               {['wheat', 'solar', 'semiconductor', 'software', 'UPI', 'logistics'].map((term) => (
-                <button key={term} type="button" className="chip-btn" onClick={() => setQuery(term)}>
+                <button
+                  key={term}
+                  type="button"
+                  className="chip-btn"
+                  onClick={() => {
+                    setQuery(term);
+                    setDebouncedQuery(term);
+                  }}
+                >
                   {term}
                 </button>
               ))}
@@ -246,8 +306,16 @@ export default function HomePage() {
                         {rows.map((item) => (
                           <tr
                             key={item.code}
+                            tabIndex={0}
+                            aria-selected={item.code === selectedCode}
                             className={item.code === selectedCode ? 'ledger-row-btn selected' : 'ledger-row-btn'}
                             onClick={() => setSelectedCode(item.code)}
+                            onKeyDown={(e) => {
+                              if (e.key === 'Enter' || e.key === ' ') {
+                                e.preventDefault();
+                                setSelectedCode(item.code);
+                              }
+                            }}
                           >
                             <td>
                               <span className="code-pill">{item.code}</span>
@@ -266,7 +334,11 @@ export default function HomePage() {
               </div>
 
               <aside className="detail-card" aria-label="Selected code inspector">
-                {selectedDetail ? (
+                {detailError ? (
+                  <div className="error-box" role="alert">{detailError}</div>
+                ) : detailLoading ? (
+                  <p className="muted small">Loading details for {selectedCode}...</p>
+                ) : selectedDetail ? (
                   <div>
                     <div className="section-card-head">
                       <span className="code-pill">{selectedDetail.code}</span>
@@ -318,7 +390,7 @@ export default function HomePage() {
           </div>
         ) : (
           <div>
-            <div className="filter-bar">
+            <div className="filter-bar compact">
               <div className="field">
                 <label htmlFor="cw-from">Source classification</label>
                 <select id="cw-from" className="select" value={cwFrom} onChange={(e) => setCwFrom(e.target.value)}>
@@ -336,7 +408,6 @@ export default function HomePage() {
                   placeholder="e.g. 2610, 6201, 4772, 011101"
                 />
               </div>
-              <div />
               <button type="button" className="btn" onClick={() => runCrosswalk()}>
                 Map Code
               </button>
@@ -387,42 +458,51 @@ export default function HomePage() {
                     Official MoSPI Concordance Formula: <span className="mono">{cwResult.raw_mapping}</span>
                   </p>
                 )}
-                <div className="ledger-table-wrap" style={{ marginTop: 10 }}>
-                  <table className="ledger-table">
-                    <thead>
-                      <tr>
-                        <th>Target Class</th>
-                        <th>Match</th>
-                        <th>Description &amp; Candidate Sub-Classes</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {cwResult.mappings.map((m) => {
-                        const targetCode = m.nic2025_class || m.nic2008_class;
-                        return (
-                          <tr key={targetCode}>
-                            <td>
-                              <span className="code-pill">{targetCode}</span>
-                            </td>
-                            <td>
-                              {m.is_partial ? <span className="partial-tag">partial (p)</span> : <span className="level-tag">full</span>}
-                            </td>
-                            <td>
-                              <div>{m.description}</div>
-                              {Array.isArray(m.subclasses) && m.subclasses.length > 0 && (
-                                <div className="small muted" style={{ marginTop: 4 }}>
-                                  Sub-Classes:{' '}
-                                  {m.subclasses.slice(0, 4).map((sc) => `${sc.code} ${sc.description}`).join(' · ')}
-                                  {m.subclasses.length > 4 ? ` (+${m.subclasses.length - 4} more)` : ''}
-                                </div>
-                              )}
-                            </td>
-                          </tr>
-                        );
-                      })}
-                    </tbody>
-                  </table>
-                </div>
+                {cwResult.mappings.length === 0 ? (
+                  <div className="empty-box" style={{ marginTop: 10 }}>
+                    <p><strong>No 4-digit concordance mapping found for {cwResult.queried_code}.</strong></p>
+                    <p className="muted small">
+                      MoSPI Part III concordance covers active 4-digit Classes only; orphan legacy sub-classes have no direct 4-digit target.
+                    </p>
+                  </div>
+                ) : (
+                  <div className="ledger-table-wrap" style={{ marginTop: 10 }}>
+                    <table className="ledger-table">
+                      <thead>
+                        <tr>
+                          <th>Target Class</th>
+                          <th>Match</th>
+                          <th>Description &amp; Candidate Sub-Classes</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {cwResult.mappings.map((m) => {
+                          const targetCode = m.nic2025_class || m.nic2008_class;
+                          return (
+                            <tr key={targetCode}>
+                              <td>
+                                <span className="code-pill">{targetCode}</span>
+                              </td>
+                              <td>
+                                {m.is_partial ? <span className="partial-tag">partial (p)</span> : <span className="level-tag">full</span>}
+                              </td>
+                              <td>
+                                <div>{m.description}</div>
+                                {Array.isArray(m.subclasses) && m.subclasses.length > 0 && (
+                                  <div className="small muted" style={{ marginTop: 4 }}>
+                                    Sub-Classes:{' '}
+                                    {m.subclasses.slice(0, 4).map((sc) => `${sc.code} ${sc.description}`).join(' · ')}
+                                    {m.subclasses.length > 4 ? ` (+${m.subclasses.length - 4} more)` : ''}
+                                  </div>
+                                )}
+                              </td>
+                            </tr>
+                          );
+                        })}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
               </div>
             )}
           </div>

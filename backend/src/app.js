@@ -32,24 +32,23 @@ export function createApp(options = {}) {
   app.disable('x-powered-by');
   app.use(cors({ origin: '*', methods: ['GET', 'HEAD', 'OPTIONS'], allowedHeaders: ['Content-Type', 'Accept'] }));
 
-  if (options.rateLimit !== false) {
-    app.use(
-      rateLimit({
-        windowMs: 15 * 60 * 1000,
-        limit: options.rateLimitMax ?? 100,
-        standardHeaders: false,
-        legacyHeaders: false,
-        handler: (req, res) =>
-          res.status(429).json({
-            success: false,
-            error: {
-              code: 'RATE_LIMITED',
-              message: 'Too many requests. The limit is 100 requests per 15 minutes per IP address on each server instance.',
-            },
-          }),
-      }),
-    );
-  }
+  const limiter =
+    options.rateLimit !== false
+      ? rateLimit({
+          windowMs: 15 * 60 * 1000,
+          limit: options.rateLimitMax ?? 100,
+          standardHeaders: false,
+          legacyHeaders: false,
+          handler: (req, res) =>
+            res.status(429).json({
+              success: false,
+              error: {
+                code: 'RATE_LIMITED',
+                message: 'Too many requests. The limit is 100 requests per 15 minutes per IP address on each server instance.',
+              },
+            }),
+        })
+      : (req, res, next) => next();
 
   const ok = (res, data, meta = {}) => {
     const { fetched_at, attribution, disclaimer } = nic.meta;
@@ -90,10 +89,11 @@ export function createApp(options = {}) {
     );
   }
 
-  app.get('/', info);
-  app.get('/health', info);
+  app.get('/', limiter, info);
+  app.get('/health', limiter, info);
 
   const v1 = express.Router();
+  v1.use(limiter);
 
   v1.get('/nic2025', (req, res) => {
     const result = nic.queryNic2025(req.query);
@@ -142,6 +142,7 @@ export function createApp(options = {}) {
   app.use((req, res) => {
     if (
       req.accepts(['json', 'html']) === 'html' &&
+      req.path !== '/v1' &&
       !req.path.startsWith('/v1/') &&
       fs.existsSync(path.join(distDir, '404.html'))
     ) {

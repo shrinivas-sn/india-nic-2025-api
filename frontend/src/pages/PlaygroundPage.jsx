@@ -58,6 +58,7 @@ export default function PlaygroundPage() {
     try {
       const res = await fetch(reqPath, { signal: controller.signal });
       const data = await res.json();
+      if (controller.signal.aborted) return;
       setStatusLine(`HTTP ${res.status}`);
       setResponse(data);
     } catch (err) {
@@ -66,7 +67,7 @@ export default function PlaygroundPage() {
         setResponse({ success: false, error: { code: 'NETWORK_ERROR', message: err.message } });
       }
     } finally {
-      setLoading(false);
+      if (!controller.signal.aborted) setLoading(false);
     }
   }
 
@@ -87,7 +88,7 @@ export default function PlaygroundPage() {
             value={endpoint}
             onChange={setEndpoint}
             options={ENDPOINT_OPTIONS}
-            allLabel="Choose endpoint..."
+            allowEmpty={false}
           />
 
           {endpoint === 'nic2025-search' && (
@@ -97,10 +98,17 @@ export default function PlaygroundPage() {
                 <input id="pg-q" className="input" value={q} onChange={(e) => setQ(e.target.value)} />
               </div>
               <div className="field">
-                <label htmlFor="pg-level">Level (2, 3, 4, 6) / Section</label>
+                <label htmlFor="pg-level">Level (2, 3, 4, 6) / Section (A–V)</label>
                 <div style={{ display: 'flex', gap: 8 }}>
                   <input id="pg-level" className="input mono" value={level} onChange={(e) => setLevel(e.target.value)} placeholder="6" />
-                  <input className="input mono" value={section} onChange={(e) => setSection(e.target.value)} placeholder="A" />
+                  <input
+                    id="pg-section"
+                    aria-label="Section filter (A–V)"
+                    className="input mono"
+                    value={section}
+                    onChange={(e) => setSection(e.target.value)}
+                    placeholder="A"
+                  />
                 </div>
               </div>
             </>

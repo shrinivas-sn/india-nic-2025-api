@@ -1,4 +1,5 @@
-import { createContext, useContext } from 'react';
+import { createContext, useContext, useEffect, useState } from 'react';
+import { DEFAULT_SITE_URL } from '../content/site';
 
 const OriginContext = createContext('');
 
@@ -8,7 +9,13 @@ export function OriginProvider({ value, children }) {
 
 export function useOrigin() {
   const ctx = useContext(OriginContext);
-  if (ctx) return ctx;
-  if (typeof window !== 'undefined' && window.location?.origin) return window.location.origin;
-  return 'https://india-nic-2025-api.vercel.app';
+  const [origin, setOrigin] = useState(ctx || DEFAULT_SITE_URL);
+
+  useEffect(() => {
+    if (!ctx && typeof window !== 'undefined' && window.location?.origin) {
+      setOrigin(window.location.origin);
+    }
+  }, [ctx]);
+
+  return ctx || origin;
 }

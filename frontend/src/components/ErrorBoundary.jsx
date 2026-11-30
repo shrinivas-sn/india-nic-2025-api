@@ -15,8 +15,8 @@ export default class ErrorBoundary extends React.Component {
       return (
         <div className="container page-shell">
           <div className="panel">
-            <h1>Something went wrong</h1>
-            <p className="muted">An unexpected rendering error occurred. Reload the page to continue.</p>
+            <h1>Portal view failed to render</h1>
+            <p className="muted">An unexpected rendering error occurred. Reload the page or return to Explorer to continue.</p>
           </div>
         </div>
       );

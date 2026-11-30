@@ -376,8 +376,8 @@ export class NicService {
           description: sourceRecord.description,
           section: sourceRecord.section,
         },
-        raw_mapping: cw.raw_mapping,
-        mappings: cw.mappings,
+        raw_mapping: cw?.raw_mapping ?? null,
+        mappings: cw?.mappings ?? [],
       };
     }
 

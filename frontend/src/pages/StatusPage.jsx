@@ -9,11 +9,22 @@ export default function StatusPage({ apiStatus }) {
   useEffect(() => {
     const controller = new AbortController();
     fetch('/v1/meta', { signal: controller.signal })
-      .then((res) => res.json())
-      .then((body) => {
-        if (body?.success && body.data) setLiveMeta(body.data);
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
       })
-      .catch(() => setHealthError('Live /v1/meta probe fell back to build snapshot.'));
+      .then((body) => {
+        if (controller.signal.aborted) return;
+        if (body?.success && body.data) {
+          setLiveMeta(body.data);
+          setHealthError('');
+        }
+      })
+      .catch((err) => {
+        if (err.name !== 'AbortError') {
+          setHealthError('Live /v1/meta probe fell back to build snapshot.');
+        }
+      });
     return () => controller.abort();
   }, []);
 
@@ -30,7 +41,7 @@ export default function StatusPage({ apiStatus }) {
         <StatusBadge status={apiStatus} />
       </div>
 
-      {healthError && <div className="error-box">{healthError}</div>}
+      {healthError && <div className="error-box" role="alert">{healthError}</div>}
 
       <div className="stats-strip">
         <div className="stat-cell">
