@@ -3,6 +3,13 @@ import CodeSnippet from '../components/CodeSnippet';
 import { GUIDES } from '../content/guidesData';
 import NotFoundPage from './NotFoundPage';
 
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function formatDisplayDate(value) {
+  const d = new Date(value);
+  if (Number.isNaN(d.getTime())) return String(value || '');
+  return `${String(d.getUTCDate()).padStart(2, '0')} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+}
+
 export default function GuidesPage() {
   const { id } = useParams();
   const activeGuide = id ? GUIDES.find((g) => g.id === id) : GUIDES[0];
@@ -34,6 +41,7 @@ export default function GuidesPage() {
               {activeGuide.category} · {activeGuide.date} · {activeGuide.readTime}
             </div>
             <h1>{activeGuide.title}</h1>
+          <p style={{ fontSize: '0.88rem', opacity: 0.78, margin: '4px 0 8px' }}>{`Last updated: ${formatDisplayDate(activeGuide.date)}`}</p>
             <p className="lead">{activeGuide.summary}</p>
 
             {activeGuide.sections.map((sec) => (

@@ -2,6 +2,13 @@ import { useEffect, useState } from 'react';
 import StatusBadge from '../components/StatusBadge';
 import snapshot from '../generated/snapshot.json';
 
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function formatDisplayDate(value) {
+  const d = new Date(value);
+  if (Number.isNaN(d.getTime())) return String(value || '');
+  return `${String(d.getUTCDate()).padStart(2, '0')} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+}
+
 export default function StatusPage({ apiStatus }) {
   const [liveMeta, setLiveMeta] = useState(snapshot.meta);
   const [healthError, setHealthError] = useState('');
@@ -37,6 +44,7 @@ export default function StatusPage({ apiStatus }) {
         <div>
           <h1>Service Status &amp; Provenance</h1>
           <p className="lead">Live /health status, MoSPI source SHA-256 checksums, and dataset coverage.</p>
+          <p style={{ fontSize: '0.88rem', opacity: 0.78, margin: '4px 0 0' }}>{`Last updated: ${formatDisplayDate(liveMeta.fetched_at)}`}</p>
         </div>
         <StatusBadge status={apiStatus} />
       </div>
