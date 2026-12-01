@@ -60,3 +60,9 @@ npm run ingest
 ## Attribution & License
 
 Data sourced from the **National Statistics Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI), Government of India** (`https://www.mospi.gov.in/`) and classified as **Category A** under MoSPI's **Guidelines for Statistical Data Dissemination (GSDD) 2026** (`https://www.mospi.gov.in/CopyrightPolicy`), which permits free access, reproduction, adaptation, and commercial or non-commercial reuse with attribution. The JSON indexes and bidirectional crosswalk provided here are adapted from MoSPI's official workbooks and publication PDF for API delivery and do not imply endorsement or association by MoSPI or the Government of India.
+
+## Licence
+
+Code: MIT (see LICENSE). Data: MoSPI Copyright Policy (mospi.gov.in/CopyrightPolicy) / GSDD 2026 Category A: free access, reproduction, adaptation, and reuse with attribution
+
+Attribution: National Statistics Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI), Government of India (mospi.gov.in) — GSDD 2026 Category A
