@@ -113,6 +113,13 @@ export default function DocsPage() {
           Not provided: direct 6-digit to 5-digit Sub-Class concordance (official concordance is 4-digit Class level), CIN/GSTIN/Udyam entity filings, or non-Indian UN ISIC Rev. 5 tables.
         </p>
       </section>
+      <section className="panel">
+        <h2>Machine-Readable Specifications</h2>
+        <p>
+          Download the <a href="/openapi.json">OpenAPI 3.1 specification</a> (<code>/openapi.json</code>) or the{' '}
+          <a href="/llms.txt">LLMs index</a> (<code>/llms.txt</code>).
+        </p>
+      </section>
     </div>
   );
 }
