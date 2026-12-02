@@ -24,6 +24,11 @@ export const PAGE_META = {
     description:
       'Live /health probe, MoSPI source SHA-256 checksums, Last-Modified timestamps, and verified NIC-2025 and NIC-2008 record counts.',
   },
+  '/about': {
+    title: 'About India NIC-2025 API — why it exists and who built it',
+    description:
+      'Why the India NIC-2025 API exists, who built it, how MoSPI NIC tables and crosswalks are parsed, and how to report issues.',
+  },
 };
 
 export const NOT_FOUND_META = {

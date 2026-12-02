@@ -22,6 +22,9 @@ export default function Navbar({ apiStatus }) {
           <NavLink to="/guides" className={({ isActive }) => (isActive ? 'nav-link active' : 'nav-link')}>
             Guides
           </NavLink>
+          <NavLink to="/about" className={({ isActive }) => (isActive ? 'nav-link active' : 'nav-link')}>
+            About
+          </NavLink>
           <NavLink to="/status" className={({ isActive }) => (isActive ? 'nav-link active' : 'nav-link')}>
             Status
           </NavLink>
