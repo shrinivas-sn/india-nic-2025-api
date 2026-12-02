@@ -66,3 +66,9 @@ Data sourced from the **National Statistics Office (NSO), Ministry of Statistics
 Code: MIT (see LICENSE). Data: MoSPI Copyright Policy (mospi.gov.in/CopyrightPolicy) / GSDD 2026 Category A: free access, reproduction, adaptation, and reuse with attribution
 
 Attribution: National Statistics Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI), Government of India (mospi.gov.in) — GSDD 2026 Category A
+
+<!-- identity:start -->
+## Built by
+
+Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-nic-2025-api.vercel.app/about).
+<!-- identity:end -->

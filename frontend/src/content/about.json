@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India NIC-2025 API exists: MoSPI's NIC-2025 and NIC-2008 industry codes and their concordance as JSON, who built it, and how to report issues.",
+  "problem": "India's National Industrial Classification moved from NIC-2008 to NIC-2025. Business registration, survey and statistics systems must classify activities with the new codes and map the old ones, and MoSPI publishes them as spreadsheets and a PDF concordance.",
+  "whyBuilt": "I built this API so developers can search NIC-2025 codes, browse the hierarchy, and map between NIC-2025 and NIC-2008 classes with one keyless request.",
+  "audiences": [
+    "Developers of business-registration and MSME tools",
+    "Statisticians and survey teams",
+    "Researchers working with Indian industry data"
+  ],
+  "howMade": "The data is parsed from MoSPI's NIC-2025 and NIC-2008 spreadsheets and the concordance in the NIC-2025 publication, keeping its partial-split and multi-class markers.",
+  "updated": "2026-12-02"
+}
