@@ -755,6 +755,13 @@ pre,
   display: inline-block;
   padding: 2px 0;
 }
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
 @media (hover: hover) {
   .footer-nav-list a:hover { color: var(--accent); }
 }
