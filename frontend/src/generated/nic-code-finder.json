@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "attribution": "National Statistics Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI), Government of India (mospi.gov.in) — GSDD 2026 Category A",
+    "published_date": "2025-11-18",
+    "fetched_at": "2026-11-30T13:52:22.539Z",
+    "counts": {
+      "nic2025": {
+        "sections": 22,
+        "divisions": 86,
+        "groups": 257,
+        "classes": 463,
+        "subclasses": 1887,
+        "total_codes": 2693,
+        "total_nodes_including_sections": 2715
+      },
+      "nic2008": {
+        "divisions": 88,
+        "groups": 238,
+        "classes": 419,
+        "subclasses": 1304,
+        "total_codes": 2049
+      },
+      "crosswalk": {
+        "nic2025_classes_mapped": 463,
+        "nic2008_classes_mapped": 419
+      }
+    }
+  },
+  "example_groups": [
+    {
+      "keyword": "software",
+      "total_matched": 36,
+      "items": [
+        {
+          "code": "1701",
+          "level_name": "Class",
+          "description": "Manufacture of pulp, paper and paperboard",
+          "section": "C",
+          "class_code": "1701",
+          "nic2008_matches": [
+            "undefined (Manufacture of pulp, paper and paperboard)"
+          ]
+        },
+        {
+          "code": "1820",
+          "level_name": "Class",
+          "description": "Reproduction of recorded media",
+          "section": "C",
+          "class_code": "1820",
+          "nic2008_matches": [
+            "undefined (Reproduction of recorded media)"
+          ]
+        },
+        {
+          "code": "2640",
+          "level_name": "Class",
+          "description": "Manufacture of consumer electronics",
+          "section": "C",
+          "class_code": "2640",
+          "nic2008_matches": [
+            "undefined (Manufacture of consumer electronics)"
+          ]
+        },
+        {
+          "code": "3240",
+          "level_name": "Class",
+          "description": "Manufacture of games and toys",
+          "section": "C",
+          "class_code": "3240",
+          "nic2008_matches": [
+            "undefined (Manufacture of games and toys)"
+          ]
+        },
+        {
+          "code": "461005",
+          "level_name": "Sub-Class",
+          "description": "Activities of commission agents involved in wholesale of computers, computer periheral equipment and software",
+          "section": "G",
+          "class_code": "4610",
+          "nic2008_matches": [
+            "undefined (Wholesale on a fee or contract basis)"
+          ]
+        },
+        {
+          "code": "4651",
+          "level_name": "Class",
+          "description": "Wholesale of computers, computer peripheral equipment and software",
+          "section": "G",
+          "class_code": "4651",
+          "nic2008_matches": [
+            "undefined (Wholesale of computers, computer peripheral equipment and software)"
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "retail",
+      "total_matched": 323,
+      "items": [
+        {
+          "code": "1075",
+          "level_name": "Class",
+          "description": "Manufacture of prepared meals and dishes",
+          "section": "C",
+          "class_code": "1075",
+          "nic2008_matches": [
+            "undefined (Manufacture of prepared meals and dishes)"
+          ]
+        },
+        {
+          "code": "2100",
+          "level_name": "Class",
+          "description": "Manufacture of pharmaceuticals, medicinal chemical and botanical products",
+          "section": "C",
+          "class_code": "2100",
+          "nic2008_matches": [
+            "undefined (Manufacture of pharmaceuticals, medicinal chemical and botanical products)"
+          ]
+        },
+        {
+          "code": "3520",
+          "level_name": "Class",
+          "description": "Manufacture of gas; distribution of gaseous fuels through mains",
+          "section": "D",
+          "class_code": "3520",
+          "nic2008_matches": [
+            "undefined (Manufacture of gas; distribution of gaseous fuels through mains)"
+          ]
+        },
+        {
+          "code": "46",
+          "level_name": "Division",
+          "description": "Wholesale trade",
+          "section": "G",
+          "class_code": "",
+          "nic2008_matches": []
+        },
+        {
+          "code": "461",
+          "level_name": "Group",
+          "description": "Wholesale on a fee or contract basis",
+          "section": "G",
+          "class_code": "",
+          "nic2008_matches": []
+        },
+        {
+          "code": "4610",
+          "level_name": "Class",
+          "description": "Wholesale on a fee or contract basis",
+          "section": "G",
+          "class_code": "4610",
+          "nic2008_matches": [
+            "undefined (Wholesale on a fee or contract basis)"
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "restaurant",
+      "total_matched": 11,
+      "items": [
+        {
+          "code": "1075",
+          "level_name": "Class",
+          "description": "Manufacture of prepared meals and dishes",
+          "section": "C",
+          "class_code": "1075",
+          "nic2008_matches": [
+            "undefined (Manufacture of prepared meals and dishes)"
+          ]
+        },
+        {
+          "code": "3099",
+          "level_name": "Class",
+          "description": "Manufacture of other transport equipment n.e.c.",
+          "section": "C",
+          "class_code": "3099",
+          "nic2008_matches": [
+            "undefined (Manufacture of other transport equipment n.e.c.)"
+          ]
+        },
+        {
+          "code": "5011",
+          "level_name": "Class",
+          "description": "Sea and coastal passenger water transport",
+          "section": "H",
+          "class_code": "5011",
+          "nic2008_matches": [
+            "undefined (Sea and coastal passenger water transport)"
+          ]
+        },
+        {
+          "code": "5021",
+          "level_name": "Class",
+          "description": "Inland passenger water transport",
+          "section": "H",
+          "class_code": "5021",
+          "nic2008_matches": [
+            "undefined (Inland passenger water transport)"
+          ]
+        },
+        {
+          "code": "561",
+          "level_name": "Group",
+          "description": "Restaurants and mobile food service activities",
+          "section": "I",
+          "class_code": "",
+          "nic2008_matches": []
+        },
+        {
+          "code": "5610",
+          "level_name": "Class",
+          "description": "Restaurants and mobile food service activities",
+          "section": "I",
+          "class_code": "5610",
+          "nic2008_matches": [
+            "undefined (Restaurants and mobile food service activities)"
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "consultancy",
+      "total_matched": 72,
+      "items": [
+        {
+          "code": "61",
+          "level_name": "Division",
+          "description": "Telecommunications",
+          "section": "K",
+          "class_code": "",
+          "nic2008_matches": []
+        },
+        {
+          "code": "611",
+          "level_name": "Group",
+          "description": "Wired, wireless, and satellite telecommunication activities",
+          "section": "K",
+          "class_code": "",
+          "nic2008_matches": []
+        },
+        {
+          "code": "6110",
+          "level_name": "Class",
+          "description": "Wired, wireless, and satellite telecommunication activities",
+          "section": "K",
+          "class_code": "6110",
+          "nic2008_matches": [
+            "undefined (Wired telecommunications activities)",
+            "undefined (Wireless telecommunications activities)",
+            "undefined (Satellite telecommunications activities)"
+          ]
+        },
+        {
+          "code": "611001",
+          "level_name": "Sub-Class",
+          "description": "Operating, maintaining or providing access to facilities for the transmission of voice, data, text, sound and video using wired, wireless and satellite telecommunications infrastructure excluding cable distribution systems (e.g. for distribution of data and television signals)",
+          "section": "K",
+          "class_code": "6110",
+          "nic2008_matches": [
+            "undefined (Wired telecommunications activities)",
+            "undefined (Wireless telecommunications activities)",
+            "undefined (Satellite telecommunications activities)"
+          ]
+        },
+        {
+          "code": "611002",
+          "level_name": "Sub-Class",
+          "description": "Operating of cable distribution systems (e.g. for distribution of data and television signals) with or without providing customers with third-party video-on-demand services (OTT services)",
+          "section": "K",
+          "class_code": "6110",
+          "nic2008_matches": [
+            "undefined (Wired telecommunications activities)",
+            "undefined (Wireless telecommunications activities)",
+            "undefined (Satellite telecommunications activities)"
+          ]
+        },
+        {
+          "code": "611099",
+          "level_name": "Sub-Class",
+          "description": "Other wired, wireless, and satellite telecommunication activities n.e.c.",
+          "section": "K",
+          "class_code": "6110",
+          "nic2008_matches": [
+            "undefined (Wired telecommunications activities)",
+            "undefined (Wireless telecommunications activities)",
+            "undefined (Satellite telecommunications activities)"
+          ]
+        }
+      ]
+    }
+  ]
+}

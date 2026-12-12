@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import CustomSelect from '../components/CustomSelect';
 import snapshot from '../generated/snapshot.json';
 
@@ -179,6 +180,9 @@ export default function HomePage() {
         <h1>NIC Code 2025 API: search, list and NIC-2008 crosswalk</h1>
         <p className="lead">
           Keyless REST API serving MoSPI&apos;s National Industrial Classification 2025 (1,887 six-digit Sub-Classes aligned with UN ISIC Rev. 5), the complete NIC-2008 taxonomy, and the 4-digit concordance crosswalk.
+        </p>
+        <p>
+          <Link to="/nic-code-finder">NIC code finder (NIC-2025, with NIC-2008 codes)</Link>
         </p>
       </div>
 

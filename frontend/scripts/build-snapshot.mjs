@@ -79,6 +79,50 @@ const snapshot = {
 
 await fs.mkdir(path.dirname(outPath), { recursive: true });
 await fs.writeFile(outPath, `${JSON.stringify(snapshot, null, 2)}\n`);
+
+const exampleQueries = ['software', 'retail', 'restaurant', 'consultancy'];
+const exampleGroups = exampleQueries.map((kw) => {
+  const res = nic.queryNic2025({ q: kw, limit: 6 });
+  return {
+    keyword: kw,
+    total_matched: res.total_matched,
+    items: res.items.map((item) => {
+      const classCode = item.class_code || (item.code.length >= 4 ? item.code.slice(0, 4) : null);
+      let nic2008Codes = [];
+      if (classCode && /^\d{4}$/.test(classCode)) {
+        try {
+          const cw = nic.crosswalk({ from: 'nic2025', code: classCode });
+          nic2008Codes = (cw?.mappings || []).map((m) => `${m.code} (${m.description})`);
+        } catch {
+          nic2008Codes = [];
+        }
+      }
+      return {
+        code: item.code,
+        level_name: item.level_name,
+        description: item.description,
+        section: item.section,
+        class_code: classCode || '',
+        nic2008_matches: nic2008Codes,
+      };
+    }),
+  };
+});
+
+const finderData = {
+  meta: {
+    attribution: snapshot.meta.attribution,
+    published_date: snapshot.meta.published_date,
+    fetched_at: snapshot.meta.fetched_at,
+    counts: snapshot.meta.counts,
+  },
+  example_groups: exampleGroups,
+};
+
+await fs.writeFile(
+  path.join(frontendDir, 'src', 'generated', 'nic-code-finder.json'),
+  `${JSON.stringify(finderData, null, 2)}\n`,
+);
 console.log(
   `[snapshot] Wrote ${featuredRecords.length} featured records, ${sections.length} sections, ${exactOneToOne} 1:1 + ${multiOrPartial} split/aggregated crosswalk classes.`,
 );

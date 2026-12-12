@@ -183,3 +183,8 @@ test('SSR renders /about with required sections, mailto links, and footer byline
   assert.ok(footerHtml.includes('href="/about"'), 'footer on / missing /about link');
   assert.equal(footerHtml.split(identity.project.repo).length - 1, 1, 'footer should link repo once');
 });
+
+test('SSR renders /nic-code-finder page with H1', () => {
+  const html = renderRoute('/nic-code-finder');
+  assert.ok(html.includes('NIC code finder (NIC-2025, with NIC-2008 codes)'), '/nic-code-finder missing H1');
+});

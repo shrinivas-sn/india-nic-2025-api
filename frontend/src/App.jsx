@@ -6,6 +6,7 @@ import Footer from './components/Footer';
 import HomePage from './pages/HomePage';
 import PlaygroundPage from './pages/PlaygroundPage';
 import DocsPage from './pages/DocsPage';
+import NicFinderPage from './pages/NicFinderPage';
 import GuidesPage from './pages/GuidesPage';
 import StatusPage from './pages/StatusPage';
 import AboutPage from './pages/AboutPage';
@@ -33,6 +34,7 @@ export function AppContent() {
           <Route path="/" element={<HomePage />} />
           <Route path="/playground" element={<PlaygroundPage />} />
           <Route path="/docs" element={<DocsPage />} />
+          <Route path="/nic-code-finder" element={<NicFinderPage />} />
           <Route path="/guides" element={<GuidesPage />} />
           <Route path="/guides/:id" element={<GuidesPage />} />
           <Route path="/status" element={<StatusPage apiStatus={apiStatus} />} />

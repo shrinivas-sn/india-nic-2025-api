@@ -9,6 +9,11 @@ export const PAGE_META = {
     description:
       'REST endpoint reference, response envelopes, error codes, rate limits, and MoSPI GSDD 2026 Category A attribution for India NIC-2025 API.',
   },
+  '/nic-code-finder': {
+    title: 'NIC Code Finder 2025 — Search NIC Codes by Activity',
+    description:
+      'Search NIC-2025 codes by business activity and see the matching NIC-2008 code. Free, no sign-up, from MoSPI files. Example: software development.',
+  },
   '/playground': {
     title: 'Interactive API Playground — India NIC-2025 API',
     description:
