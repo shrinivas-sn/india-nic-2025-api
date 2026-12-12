@@ -176,7 +176,7 @@ export default function HomePage() {
   return (
     <div className="container page-shell">
       <div className="page-header">
-        <h1>India NIC-2025 Industry Classification &amp; Crosswalk API</h1>
+        <h1>NIC Code 2025 API: search, list and NIC-2008 crosswalk</h1>
         <p className="lead">
           Keyless REST API serving MoSPI&apos;s National Industrial Classification 2025 (1,887 six-digit Sub-Classes aligned with UN ISIC Rev. 5), the complete NIC-2008 taxonomy, and the 4-digit concordance crosswalk.
         </p>

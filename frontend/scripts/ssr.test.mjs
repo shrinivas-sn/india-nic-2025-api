@@ -71,7 +71,7 @@ const plain = (html) =>
 
 test('SSR renders every primary route cleanly with exactly one h1 and real snapshot counts', () => {
   const checks = [
-    { route: '/', expected: 'India NIC-2025 Industry Classification' },
+    { route: '/', expected: 'NIC Code 2025 API: search, list and NIC-2008 crosswalk' },
     { route: '/docs', expected: 'API Documentation' },
     { route: '/playground', expected: 'Interactive API Playground' },
     { route: '/guides', expected: String(snap.meta.counts.nic2025.subclasses.toLocaleString('en-IN')) },

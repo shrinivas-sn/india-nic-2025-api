@@ -1,8 +1,8 @@
 export const PAGE_META = {
   '/': {
-    title: 'India NIC-2025 API: 6-digit codes & crosswalk',
+    title: 'NIC Code 2025 API — Free Search, List, 2008 Crosswalk',
     description:
-      "Free, keyless REST API for India's NIC-2025 classification (1,887 6-digit Sub-Classes), NIC-2008 hierarchy, and MoSPI 4-digit crosswalk.",
+      'Free, keyless NIC-2025 API: search every 6-digit NIC code by activity, browse the full list, and map NIC-2008 codes to NIC-2025. MoSPI data, JSON.',
   },
   '/docs': {
     title: 'API Documentation — India NIC-2025 API',
