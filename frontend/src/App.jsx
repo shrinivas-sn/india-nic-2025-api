@@ -1,3 +1,4 @@
+import RelatedApis from './components/RelatedApis';
 import { useEffect, useState } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import ErrorBoundary from './components/ErrorBoundary';
@@ -42,6 +43,7 @@ export function AppContent() {
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>
+      <RelatedApis />
       <Footer />
     </ErrorBoundary>
   );
