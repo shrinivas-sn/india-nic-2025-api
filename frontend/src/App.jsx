@@ -1,3 +1,4 @@
+import Credit from './components/Credit';
 import RelatedApis from './components/RelatedApis';
 import { useEffect, useState } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
@@ -43,6 +44,7 @@ export function AppContent() {
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>
+      <Credit />
       <RelatedApis />
       <Footer />
     </ErrorBoundary>
