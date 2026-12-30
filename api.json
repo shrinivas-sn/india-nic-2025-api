@@ -47,7 +47,7 @@
     "targets": [
       {
         "repo": "public-apis/public-apis",
-        "pr": 9679,
+        "pr": 11029,
         "row": {
           "title": "India NIC-2025",
           "url": "https://india-nic-2025-api.vercel.app/docs",
